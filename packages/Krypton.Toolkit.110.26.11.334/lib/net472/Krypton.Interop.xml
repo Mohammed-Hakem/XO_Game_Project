@@ -1,0 +1,2891 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Krypton.Interop</name>
+    </assembly>
+    <members>
+        <member name="T:Krypton.Toolkit.BoolExtensions">
+            <summary>
+            Extension methods for working with the PI.BOOL type and standard boolean values.
+            These methods provide convenient conversions between native Windows BOOL values and .NET bool values.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.BoolExtensions.IsTrue(Krypton.Toolkit.PI.BOOL)">
+            <summary>
+            Determines whether the BOOL value represents true.
+            </summary>
+            <param name="b">The BOOL value to check</param>
+            <returns>True if the BOOL value is not FALSE; otherwise, false</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.BoolExtensions.IsFalse(Krypton.Toolkit.PI.BOOL)">
+            <summary>
+            Determines whether the BOOL value represents false.
+            </summary>
+            <param name="b">The BOOL value to check</param>
+            <returns>True if the BOOL value is FALSE; otherwise, false</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.BoolExtensions.ToBOOL(System.Boolean)">
+            <summary>
+            Converts a .NET boolean value to a Windows BOOL value.
+            </summary>
+            <param name="b">The boolean value to convert</param>
+            <returns>PI.BOOL.TRUE if the boolean is true; otherwise, PI.BOOL.FALSE</returns>
+        </member>
+        <member name="T:Krypton.Toolkit.Libraries">
+            <summary>
+            Contains string constants for Windows API library names used in Platform Invoke declarations.
+            These constants provide centralized references to Windows system DLLs and components.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Comctl32">
+            <summary>Common Controls library - provides advanced UI controls</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Comdlg32">
+            <summary>Common Dialog library - provides standard dialog boxes</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.DWMApi">
+            <summary>Desktop Window Manager API - provides window composition and effects</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Gdi32">
+            <summary>Graphics Device Interface - provides drawing and graphics functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Gdiplus">
+            <summary>GDI+ library - provides advanced 2D graphics capabilities</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Hhctrl">
+            <summary>HTML Help Control - provides help system functionality</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Imm32">
+            <summary>Input Method Manager - provides input method editor support</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Imageres">
+            <summary>Image Resource library - provides access to system image resources</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Kernel32">
+            <summary>Kernel library - provides core system functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.NtDll">
+            <summary>Native API library - provides low-level system functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Ole32">
+            <summary>OLE library - provides object linking and embedding support</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Oleacc">
+            <summary>OLE Accessibility - provides accessibility support</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Oleaut32">
+            <summary>OLE Automation - provides automation support</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Powrprof">
+            <summary>Power Profile library - provides power management functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Propsys">
+            <summary>Property System library - provides property system support</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.RichEdit41">
+            <summary>Rich Edit 4.1 control - provides rich text editing capabilities</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.SHCore">
+            <summary>Shell Core library - provides shell functionality</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Shell32">
+            <summary>Shell library - provides shell and file system functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.Shlwapi">
+            <summary>Shell Lightweight Utility API - provides shell utility functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.UiaCore">
+            <summary>UI Automation Core - provides accessibility and automation support</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.User32">
+            <summary>User library - provides window management and user interface functions</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.Libraries.UxTheme">
+            <summary>Visual Styles library - provides theme and visual style support</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI">
+            <summary>
+            Platform Invoke declarations and Windows API bindings.
+            This class contains P/Invoke method declarations, Windows constants, enums, and structures
+            required for native Windows functionality integration in the Krypton Toolkit.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.HWND_TOPMOST">
+            <summary>
+                Places the window above all non-topmost windows. The window maintains its topmost position even when it is deactivated.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.HWND_NOTOPMOST">
+            <summary>
+                Places the window above all non-topmost windows (that is, behind all topmost windows). This flag has no effect if the window is already a non-topmost window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.HWND_TOP">
+            <summary>
+                Places the window at the top of the Z order.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.HWND_BOTTOM">
+            <summary>
+                Places the window at the bottom of the Z order. If the hWnd parameter identifies a topmost window, the window loses its topmost status and is placed at the bottom of all other windows.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.MenuItemInfoMask">
+            <summary>
+            Menu item info mask constants used to specify which members of the MENUITEMINFO structure are valid.
+            These flags control which information is retrieved or set when working with menu items.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_STATE">
+            <summary>State member is valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_ID">
+            <summary>ID member is valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_SUBMENU">
+            <summary>Submenu handle member is valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_CHECKMARKS">
+            <summary>Check mark bitmap members are valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_TYPE">
+            <summary>Type member is valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_DATA">
+            <summary>Item data member is valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_STRING">
+            <summary>String members are valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_BITMAP">
+            <summary>Bitmap member is valid</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemInfoMask.MIIM_FTYPE">
+            <summary>FType member is valid</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.MenuItemType">
+            <summary>
+            Menu item type constants that specify the appearance and behavior of menu items.
+            These flags control how menu items are displayed and function within menus.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_STRING">
+            <summary>Menu item displays a text string</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_BITMAP">
+            <summary>Menu item displays a bitmap</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_MENUBARBREAK">
+            <summary>Menu item is placed on a new line in the menu bar or a new column in a submenu</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_MENUBREAK">
+            <summary>Menu item is placed on a new line in a submenu</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_OWNERDRAW">
+            <summary>Menu item is owner-drawn</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_RADIOCHECK">
+            <summary>Menu item is a radio button (exclusive selection)</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_SEPARATOR">
+            <summary>Menu item is a separator line</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemType.MFT_RIGHTORDER">
+            <summary>Menu items are right-aligned in the menu bar</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.MenuItemState">
+            <summary>
+            Menu item state constants that specify the current state of menu items.
+            These flags control the visual appearance and interaction behavior of menu items.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemState.MFS_GRAYED">
+            <summary>Menu item is grayed (disabled)</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemState.MFS_DISABLED">
+            <summary>Menu item is disabled</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemState.MFS_CHECKED">
+            <summary>Menu item is checked (has a check mark)</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemState.MFS_HILITE">
+            <summary>Menu item is highlighted (currently selected)</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MenuItemState.MFS_DEFAULT">
+            <summary>Menu item is the default item in the menu</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.WndProc">
+            <summary>
+            Represents the callback method for window procedures that process messages sent to a window.
+            This delegate is used for custom window procedures in Windows API interop scenarios.
+            </summary>
+            <param name="hWnd">Handle to the window that received the message</param>
+            <param name="msg">The message identifier</param>
+            <param name="wParam">Additional message-specific information</param>
+            <param name="lParam">Additional message-specific information</param>
+            <returns>The result of the message processing, dependent on the message sent</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.PtrToStructure(System.IntPtr,System.Type)">
+            <summary>
+            Marshals data from an unmanaged block of memory to a newly allocated managed object of the specified type.
+            </summary>
+            <param name="lparam">A pointer to an unmanaged block of memory</param>
+            <param name="cls">The type of object to create</param>
+            <returns>A managed object containing the data pointed to by the lparam parameter</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.StructureToPtr(System.Object,System.IntPtr,System.Boolean)">
+            <summary>
+            Marshals data from a managed object to an unmanaged block of memory.
+            </summary>
+            <param name="cls">The object to marshal</param>
+            <param name="lparam">A pointer to an unmanaged block of memory</param>
+            <param name="deleteOld">True to call Marshal.DestroyStructure on the lparam parameter before copying the data</param>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.DeviceCap">
+            <summary>
+            Device capability constants used with the GetDeviceCaps function to retrieve device-specific information.
+            These values specify the type of information to retrieve about a display device or printer.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.DRIVERVERSION">
+            <summary>
+            Device driver version
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.TECHNOLOGY">
+            <summary>
+            Device classification
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.HORZSIZE">
+            <summary>
+            Horizontal size in millimeters
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.VERTSIZE">
+            <summary>
+            Vertical size in millimeters
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.HORZRES">
+            <summary>
+            Horizontal width in pixels
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.VERTRES">
+            <summary>
+            Vertical height in pixels
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.BITSPIXEL">
+            <summary>
+            Number of bits per pixel
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.PLANES">
+            <summary>
+            Number of planes
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.NUMBRUSHES">
+            <summary>
+            Number of brushes the device has
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.NUMPENS">
+            <summary>
+            Number of pens the device has
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.NUMMARKERS">
+            <summary>
+            Number of markers the device has
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.NUMFONTS">
+            <summary>
+            Number of fonts the device has
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.NUMCOLORS">
+            <summary>
+            Number of colors the device supports
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.PDEVICESIZE">
+            <summary>
+            Size required for device descriptor
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.CURVECAPS">
+            <summary>
+            Curve capabilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.LINECAPS">
+            <summary>
+            Line capabilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.POLYGONALCAPS">
+            <summary>
+            Polygonal capabilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.TEXTCAPS">
+            <summary>
+            Text capabilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.CLIPCAPS">
+            <summary>
+            Clipping capabilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.RASTERCAPS">
+            <summary>
+            Bitblt capabilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.ASPECTX">
+            <summary>
+            Length of the X leg
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.ASPECTY">
+            <summary>
+            Length of the Y leg
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.ASPECTXY">
+            <summary>
+            Length of the hypotenuse
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.SHADEBLENDCAPS">
+            <summary>
+            Shading and Blending caps
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.LOGPIXELSX">
+            <summary>
+            Logical pixels inch in X
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.LOGPIXELSY">
+            <summary>
+            Logical pixels inch in Y
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.SIZEPALETTE">
+            <summary>
+            Number of entries in physical palette
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.NUMRESERVED">
+            <summary>
+            Number of reserved entries in palette
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.COLORRES">
+            <summary>
+            Actual color resolution
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.PHYSICALWIDTH">
+            <summary>
+            Physical Width in device units
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.PHYSICALHEIGHT">
+            <summary>
+            Physical Height in device units
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.PHYSICALOFFSETX">
+            <summary>
+            Physical Printable Area x margin
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.PHYSICALOFFSETY">
+            <summary>
+            Physical Printable Area y margin
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.SCALINGFACTORX">
+            <summary>
+            Scaling factor x
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.SCALINGFACTORY">
+            <summary>
+            Scaling factor y
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.VREFRESH">
+            <summary>
+            Current vertical refresh rate of the display device (for displays only) in Hz
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.DESKTOPVERTRES">
+            <summary>
+            Vertical height of entire desktop in pixels
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.DESKTOPHORZRES">
+            <summary>
+            Horizontal width of entire desktop in pixels
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.DeviceCap.BLTALIGNMENT">
+            <summary>
+            Preferred blt alignment
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.BOOL">
+            <summary>
+             Blittable version of Windows BOOL type. It is convenient in situations where
+             manual marshalling is required, or to avoid overhead of regular bool marshalling.
+            </summary>
+            <remarks>
+             Some Windows APIs return arbitrary integer values although the return type is defined
+             as BOOL. It is best to never compare BOOL to TRUE. Always use bResult != BOOL.FALSE
+             or bResult == BOOL.FALSE .
+            </remarks>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOSIZE">
+            <summary>Retains the current size (ignores the cx and cy parameters).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOMOVE">
+            <summary>Retains the current position (ignores X and Y parameters).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOZORDER">
+            <summary>Retains the current Z order (ignores the hWndInsertAfter parameter).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOREDRAW">
+            <summary>Does not redraw changes. If this flag is set, no repainting of any kind occurs. This applies to
+            the client area, the nonclient area (including the title bar and scroll bars), and any part of the parent
+            window uncovered as a result of the window being moved. When this flag is set, the application must
+            explicitly invalidate or redraw any parts of the window and parent window that need redrawing.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOACTIVATE">
+            <summary>Does not activate the window. If this flag is not set, the window is activated and moved to the
+            top of either the topmost or non-topmost group (depending on the setting of the hWndInsertAfter
+            parameter).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.DRAWFRAME">
+            <summary>Draws a frame (defined in the window's class description) around the window.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.FRAMECHANGED">
+            <summary>Applies new frame styles set using the SetWindowLong function. Sends a WM_NCCALCSIZE message to
+            the window, even if the window's size is not being changed. If this flag is not specified, WM_NCCALCSIZE
+            is sent only when the window's size is being changed.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.SHOWWINDOW">
+            <summary>Displays the window.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.HIDEWINDOW">
+            <summary>Hides the window.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOCOPYBITS">
+            <summary>Discards the entire contents of the client area. If this flag is not specified, the valid
+            contents of the client area are saved and copied back into the client area after the window is sized or
+            repositioned.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOOWNERZORDER">
+            <summary>Does not change the owner window's position in the Z order.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.NOREPOSITION">
+            <summary>Same as the SWP_NOOWNERZORDER flag.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.DONOTSENDCHANGINGEVENT">
+            <summary>Prevents the window from receiving the WM_WINDOWPOSCHANGING message.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.DEFERERASE">
+            <summary>Prevents generation of the WM_SYNCPAINT message.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SWP_.ASYNCWINDOWPOS">
+            <summary>If the calling thread and the thread that owns the window are attached to different input queues,
+            the system posts the request to the thread that owns the window. This prevents the calling thread from
+            blocking its execution while other threads process the request.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BeepType.SimpleBeep">
+            <summary>
+            A simple windows beep
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BeepType.OK">
+            <summary>
+            A standard windows OK beep
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BeepType.Question">
+            <summary>
+            A standard windows Question beep
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BeepType.Exclamation">
+            <summary>
+            A standard windows Exclamation beep
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BeepType.Asterisk">
+            <summary>
+            A standard windows Asterisk beep
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.SM_">
+            <summary>
+            Flags used with the Windows API (User32.dll):GetSystemMetrics(SystemMetric smIndex)
+              
+            This Enum and declaration signature was written by Gabriel T. Sharp
+            ai_productions@verizon.net or osirisgothra@hotmail.com
+            Obtained on pinvoke.net, please contribute your code to support the wiki!
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.ARRANGE">
+            <summary>
+            The flags that specify how the system arranged minimized windows. For more information, see the Remarks section in this topic.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CLEANBOOT">
+            <summary>
+            The value that specifies how the system is started: 
+            0 Normal boot
+            1 Fail-safe boot
+            2 Fail-safe with network boot
+            A fail-safe boot (also called SafeBoot, Safe Mode, or Clean Boot) bypasses the user startup files.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CMONITORS">
+            <summary>
+            The number of display monitors on a desktop. For more information, see the Remarks section in this topic.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CMOUSEBUTTONS">
+            <summary>
+            The number of buttons on a mouse, or zero if no mouse is installed.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXBORDER">
+            <summary>
+            The width of a window border, in pixels. This is equivalent to the SM_CXEDGE value for windows with the 3-D look.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXCURSOR">
+            <summary>
+            The width of a cursor, in pixels. The system cannot create cursors of other sizes.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXDLGFRAME">
+            <summary>
+            This value is the same as SM_CXFIXEDFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXDOUBLECLK">
+            <summary>
+            The width of the rectangle around the location of a first click in a double-click sequence, in pixels. ,
+            The second click must occur within the rectangle that is defined by SM_CXDOUBLECLK and SM_CYDOUBLECLK for the system
+            to consider the two clicks a double-click. The two clicks must also occur within a specified time.
+            To set the width of the double-click rectangle, call SystemParametersInfo with SPI_SETDOUBLECLKWIDTH.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXDRAG">
+            <summary>
+            The number of pixels on either side of a mouse-down point that the mouse pointer can move before a drag operation begins. 
+            This allows the user to click and release the mouse button easily without unintentionally starting a drag operation. 
+            If this value is negative, it is subtracted from the left of the mouse-down point and added to the right of it.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXEDGE">
+            <summary>
+            The width of a 3-D border, in pixels. This metric is the 3-D counterpart of SM_CXBORDER.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXFIXEDFRAME">
+            <summary>
+            The thickness of the frame around the perimeter of a window that has a caption but is not sizable, in pixels.
+            SM_CXFIXEDFRAME is the height of the horizontal border, and SM_CYFIXEDFRAME is the width of the vertical border.
+            This value is the same as SM_CXDLGFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXFOCUSBORDER">
+            <summary>
+            The width of the left and right edges of the focus rectangle that the DrawFocusRectdraws. 
+            This value is in pixels. 
+            Windows 2000:  This value is not supported.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXFRAME">
+            <summary>
+            This value is the same as SM_CXSIZEFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXFULLSCREEN">
+            <summary>
+            The width of the client area for a full-screen window on the primary display monitor, in pixels. 
+            To get the coordinates of the portion of the screen that is not obscured by the system taskbar or by application desktop toolbars, 
+            call the SystemParametersInfofunction with the SPI_GETWORKAREA value.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXHSCROLL">
+            <summary>
+            The width of the arrow bitmap on a horizontal scroll bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXHTHUMB">
+            <summary>
+            The width of the thumb box in a horizontal scroll bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXICON">
+            <summary>
+            The default width of an icon, in pixels. The LoadIcon function can load only icons with the dimensions 
+            that SM_CXICON and SM_CYICON specifies.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXICONSPACING">
+            <summary>
+            The width of a grid cell for items in large icon view, in pixels. Each item fits into a rectangle of size 
+            SM_CXICONSPACING by SM_CYICONSPACING when arranged. This value is always greater than or equal to SM_CXICON.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMAXIMIZED">
+            <summary>
+            The default width, in pixels, of a maximized top-level window on the primary display monitor.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMAXTRACK">
+            <summary>
+            The default maximum width of a window that has a caption and sizing borders, in pixels. 
+            This metric refers to the entire desktop. The user cannot drag the window frame to a size larger than these dimensions. 
+            A window can override this value by processing the WM_GETMINMAXINFO message.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMENUCHECK">
+            <summary>
+            The width of the default menu check-mark bitmap, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMENUSIZE">
+            <summary>
+            The width of menu bar buttons, such as the child window close button that is used in the multiple document interface, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMIN">
+            <summary>
+            The minimum width of a window, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMINIMIZED">
+            <summary>
+            The width of a minimized window, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMINSPACING">
+            <summary>
+            The width of a grid cell for a minimized window, in pixels. Each minimized window fits into a rectangle this size when arranged. 
+            This value is always greater than or equal to SM_CXMINIMIZED.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXMINTRACK">
+            <summary>
+            The minimum tracking width of a window, in pixels. The user cannot drag the window frame to a size smaller than these dimensions. 
+            A window can override this value by processing the WM_GETMINMAXINFO message.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXPADDEDBORDER">
+            <summary>
+            The amount of border padding for captioned windows, in pixels. Windows XP/2000:  This value is not supported.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXSCREEN">
+            <summary>
+            The width of the screen of the primary display monitor, in pixels. This is the same value obtained by calling 
+            GetDeviceCaps as follows: GetDeviceCaps( hdcPrimaryMonitor, HORZRES).
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXSIZE">
+            <summary>
+            The width of a button in a window caption or title bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXSIZEFRAME">
+            <summary>
+            The thickness of the sizing border around the perimeter of a window that can be resized, in pixels. 
+            SM_CXSIZEFRAME is the width of the horizontal border, and SM_CYSIZEFRAME is the height of the vertical border. 
+            This value is the same as SM_CXFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXSMICON">
+            <summary>
+            The recommended width of a small icon, in pixels. Small icons typically appear in window captions and in small icon view.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXSMSIZE">
+            <summary>
+            The width of small caption buttons, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXVIRTUALSCREEN">
+            <summary>
+            The width of the virtual screen, in pixels. The virtual screen is the bounding rectangle of all display monitors. 
+            The SM_XVIRTUALSCREEN metric is the coordinates for the left side of the virtual screen.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CXVSCROLL">
+            <summary>
+            The width of a vertical scroll bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYBORDER">
+            <summary>
+            The height of a window border, in pixels. This is equivalent to the SM_CYEDGE value for windows with the 3-D look.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYCAPTION">
+            <summary>
+            The height of a caption area, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYCURSOR">
+            <summary>
+            The height of a cursor, in pixels. The system cannot create cursors of other sizes.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYDLGFRAME">
+            <summary>
+            This value is the same as SM_CYFIXEDFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYDOUBLECLK">
+            <summary>
+            The height of the rectangle around the location of a first click in a double-click sequence, in pixels. 
+            The second click must occur within the rectangle defined by SM_CXDOUBLECLK and SM_CYDOUBLECLK for the system to consider 
+            the two clicks a double-click. The two clicks must also occur within a specified time. To set the height of the double-click 
+            rectangle, call SystemParametersInfo with SPI_SETDOUBLECLKHEIGHT.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYDRAG">
+            <summary>
+            The number of pixels above and below a mouse-down point that the mouse pointer can move before a drag operation begins. 
+            This allows the user to click and release the mouse button easily without unintentionally starting a drag operation. 
+            If this value is negative, it is subtracted from above the mouse-down point and added below it.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYEDGE">
+            <summary>
+            The height of a 3-D border, in pixels. This is the 3-D counterpart of SM_CYBORDER.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYFIXEDFRAME">
+            <summary>
+            The thickness of the frame around the perimeter of a window that has a caption but is not sizable, in pixels. 
+            SM_CXFIXEDFRAME is the height of the horizontal border, and SM_CYFIXEDFRAME is the width of the vertical border. 
+            This value is the same as SM_CYDLGFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYFOCUSBORDER">
+            <summary>
+            The height of the top and bottom edges of the focus rectangle drawn byDrawFocusRect. 
+            This value is in pixels. 
+            Windows 2000:  This value is not supported.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYFRAME">
+            <summary>
+            This value is the same as SM_CYSIZEFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYFULLSCREEN">
+            <summary>
+            The height of the client area for a full-screen window on the primary display monitor, in pixels. 
+            To get the coordinates of the portion of the screen not obscured by the system taskbar or by application desktop toolbars,
+            call the SystemParametersInfo function with the SPI_GETWORKAREA value.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYHSCROLL">
+            <summary>
+            The height of a horizontal scroll bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYICON">
+            <summary>
+            The default height of an icon, in pixels. The LoadIcon function can load only icons with the dimensions SM_CXICON and SM_CYICON.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYICONSPACING">
+            <summary>
+            The height of a grid cell for items in large icon view, in pixels. Each item fits into a rectangle of size 
+            SM_CXICONSPACING by SM_CYICONSPACING when arranged. This value is always greater than or equal to SM_CYICON.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYKANJIWINDOW">
+            <summary>
+            For double byte character set versions of the system, this is the height of the Kanji window at the bottom of the screen, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMAXIMIZED">
+            <summary>
+            The default height, in pixels, of a maximized top-level window on the primary display monitor.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMAXTRACK">
+            <summary>
+            The default maximum height of a window that has a caption and sizing borders, in pixels. This metric refers to the entire desktop. 
+            The user cannot drag the window frame to a size larger than these dimensions. A window can override this value by processing 
+            the WM_GETMINMAXINFO message.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMENU">
+            <summary>
+            The height of a single-line menu bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMENUCHECK">
+            <summary>
+            The height of the default menu check-mark bitmap, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMENUSIZE">
+            <summary>
+            The height of menu bar buttons, such as the child window close button that is used in the multiple document interface, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMIN">
+            <summary>
+            The minimum height of a window, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMINIMIZED">
+            <summary>
+            The height of a minimized window, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMINSPACING">
+            <summary>
+            The height of a grid cell for a minimized window, in pixels. Each minimized window fits into a rectangle this size when arranged. 
+            This value is always greater than or equal to SM_CYMINIMIZED.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYMINTRACK">
+            <summary>
+            The minimum tracking height of a window, in pixels. The user cannot drag the window frame to a size smaller than these dimensions. 
+            A window can override this value by processing the WM_GETMINMAXINFO message.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYSCREEN">
+            <summary>
+            The height of the screen of the primary display monitor, in pixels. This is the same value obtained by calling 
+            GetDeviceCaps as follows: GetDeviceCaps( hdcPrimaryMonitor, VERTRES).
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYSIZE">
+            <summary>
+            The height of a button in a window caption or title bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYSIZEFRAME">
+            <summary>
+            The thickness of the sizing border around the perimeter of a window that can be resized, in pixels. 
+            SM_CXSIZEFRAME is the width of the horizontal border, and SM_CYSIZEFRAME is the height of the vertical border. 
+            This value is the same as SM_CYFRAME.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYSMCAPTION">
+            <summary>
+            The height of a small caption, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYSMICON">
+            <summary>
+            The recommended height of a small icon, in pixels. Small icons typically appear in window captions and in small icon view.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYSMSIZE">
+            <summary>
+            The height of small caption buttons, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYVIRTUALSCREEN">
+            <summary>
+            The height of the virtual screen, in pixels. The virtual screen is the bounding rectangle of all display monitors. 
+            The SM_YVIRTUALSCREEN metric is the coordinates for the top of the virtual screen.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYVSCROLL">
+            <summary>
+            The height of the arrow bitmap on a vertical scroll bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.CYVTHUMB">
+            <summary>
+            The height of the thumb box in a vertical scroll bar, in pixels.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.DBCSENABLED">
+            <summary>
+            Nonzero if User32.dll supports DBCS; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.DEBUG">
+            <summary>
+            Nonzero if the debug version of User.exe is installed; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.DIGITIZER">
+            <summary>
+            Nonzero if the current operating system is Windows 7 or Windows Server 2008 R2 and the Tablet PC Input 
+            service is started; otherwise, 0. The return value is a bitmask that specifies the type of digitizer input supported by the device. 
+            For more information, see Remarks. 
+            Windows Server 2008, Windows Vista, and Windows XP/2000:  This value is not supported.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.IMMENABLED">
+            <summary>
+            Nonzero if Input Method Manager/Input Method Editor features are enabled; otherwise, 0. 
+            SM_IMMENABLED indicates whether the system is ready to use a Unicode-based IME on a Unicode application. 
+            To ensure that a language-dependent IME works, check SM_DBCSENABLED and the system ANSI code page.
+            Otherwise the ANSI-to-Unicode conversion may not be performed correctly, or some components like fonts
+            or registry settings may not be present.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MAXIMUMTOUCHES">
+            <summary>
+            Nonzero if there are digitizers in the system; otherwise, 0. SM_MAXIMUMTOUCHES returns the aggregate maximum of the 
+            maximum number of contacts supported by every digitizer in the system. If the system has only single-touch digitizers, 
+            the return value is 1. If the system has multi-touch digitizers, the return value is the number of simultaneous contacts 
+            the hardware can provide. Windows Server 2008, Windows Vista, and Windows XP/2000:  This value is not supported.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MEDIACENTER">
+            <summary>
+            Nonzero if the current operating system is the Windows XP, Media Center Edition, 0 if not.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MENUDROPALIGNMENT">
+            <summary>
+            Nonzero if drop-down menus are right-aligned with the corresponding menu-bar item; 0 if the menus are left-aligned.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MIDEASTENABLED">
+            <summary>
+            Nonzero if the system is enabled for Hebrew and Arabic languages, 0 if not.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MOUSEPRESENT">
+            <summary>
+            Nonzero if a mouse is installed; otherwise, 0. This value is rarely zero, because of support for virtual mice and because 
+            some systems detect the presence of the port instead of the presence of a mouse.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MOUSEHORIZONTALWHEELPRESENT">
+            <summary>
+            Nonzero if a mouse with a horizontal scroll wheel is installed; otherwise 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.MOUSEWHEELPRESENT">
+            <summary>
+            Nonzero if a mouse with a vertical scroll wheel is installed; otherwise 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.NETWORK">
+            <summary>
+            The least significant bit is set if a network is present; otherwise, it is cleared. The other bits are reserved for future use.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.PENWINDOWS">
+            <summary>
+            Nonzero if the Microsoft Windows for Pen computing extensions are installed; zero otherwise.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.REMOTECONTROL">
+            <summary>
+            This system metric is used in a Terminal Services environment to determine if the current Terminal Server session is 
+            being remotely controlled. Its value is nonzero if the current session is remotely controlled; otherwise, 0. 
+            You can use terminal services management tools such as Terminal Services Manager (tsadmin.msc) and shadow.exe to 
+            control a remote session. When a session is being remotely controlled, another user can view the contents of that session 
+            and potentially interact with it.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.REMOTESESSION">
+            <summary>
+            This system metric is used in a Terminal Services environment. If the calling process is associated with a Terminal Services 
+            client session, the return value is nonzero. If the calling process is associated with the Terminal Services console session, 
+            the return value is 0. 
+            Windows Server 2003 and Windows XP:  The console session is not necessarily the physical console. 
+            For more information, seeWTSGetActiveConsoleSessionId.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SAMEDISPLAYFORMAT">
+            <summary>
+            Nonzero if all the display monitors have the same color format, otherwise, 0. Two displays can have the same bit depth, 
+            but different color formats. For example, the red, green, and blue pixels can be encoded with different numbers of bits, 
+            or those bits can be located in different places in a pixel color value.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SECURE">
+            <summary>
+            This system metric should be ignored; it always returns 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SERVERR2">
+            <summary>
+            The build number if the system is Windows Server 2003 R2; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SHOWSOUNDS">
+            <summary>
+            Nonzero if the user requires an application to present information visually in situations where it would otherwise present 
+            the information only in audible form; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SHUTTINGDOWN">
+            <summary>
+            Nonzero if the current session is shutting down; otherwise, 0. Windows 2000:  This value is not supported.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SLOWMACHINE">
+            <summary>
+            Nonzero if the computer has a low-end (slow) processor; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.STARTER">
+            <summary>
+            Nonzero if the current operating system is Windows 7 Starter Edition, Windows Vista Starter, or Windows XP Starter Edition; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.SWAPBUTTON">
+            <summary>
+            Nonzero if the meanings of the left and right mouse buttons are swapped; otherwise, 0.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.TABLETPC">
+            <summary>
+            Nonzero if the current operating system is the Windows XP Tablet PC edition or if the current operating system is Windows Vista
+            or Windows 7 and the Tablet PC Input service is started; otherwise, 0. The SM_DIGITIZER setting indicates the type of digitizer 
+            input supported by a device running Windows 7 or Windows Server 2008 R2. For more information, see Remarks.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.XVIRTUALSCREEN">
+            <summary>
+            The coordinates for the left side of the virtual screen. The virtual screen is the bounding rectangle of all display monitors. 
+            The SM_CXVIRTUALSCREEN metric is the width of the virtual screen.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SM_.YVIRTUALSCREEN">
+            <summary>
+            The coordinates for the top of the virtual screen. The virtual screen is the bounding rectangle of all display monitors. 
+            The SM_CYVIRTUALSCREEN metric is the height of the virtual screen.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_HIDE">
+            <summary>
+            Hides the window and activates another window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_NORMAL">
+            <summary>
+            Activates and displays a window. If the window is minimized or
+            maximized, the system restores it to its original size and position.
+            An application should specify this flag when displaying the window
+            for the first time.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWMINIMIZED">
+            <summary>
+            Activates the window and displays it as a minimized window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWMAXIMIZED">
+            <summary>
+            Activates the window and displays it as a maximized window.
+            </summary>      
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWNOACTIVATE">
+            <summary>
+            Displays a window in its most recent size and position. This value
+            is similar to <see cref="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_NORMAL"/>, except
+            the window is not activated.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOW">
+            <summary>
+            Activates the window and displays it in its current size and position.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_MINIMIZE">
+            <summary>
+            Minimizes the specified window and activates the next top-level
+            window in the Z order.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWMINNOACTIVE">
+            <summary>
+            Displays the window as a minimized window. This value is similar to
+            <see cref="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWMINIMIZED"/>, except the
+            window is not activated.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWNA">
+            <summary>
+            Displays the window in its current size and position. This value is
+            similar to <see cref="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOW"/>, except the
+            window is not activated.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_RESTORE">
+            <summary>
+            Activates and displays the window. If the window is minimized or
+            maximized, the system restores it to its original size and position.
+            An application should specify this flag when restoring a minimized window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_SHOWDEFAULT">
+            <summary>
+            Sets the show state based on the SW_* value specified in the
+            STARTUPINFO structure passed to the CreateProcess function by the
+            program that started the application.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.ShowWindowCommands.SW_FORCEMINIMIZE">
+            <summary>
+             <b>Windows 2000/XP:</b> Minimizes a window, even if the thread
+            that owns the window is not responding. This flag should only be
+            used when minimizing windows from a different thread.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.WM_">
+            <summary>
+            I needed some "Generic" magic to get from an enum to an int for switch and boolean operands
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.CS_">
+            <summary>
+            CS_*
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_HWNDFIRST">
+            <summary>
+            The retrieved handle identifies the window of the same type that is highest in the Z order.
+            <para/>
+            If the specified window is a topmost window, the handle identifies a topmost window.
+            If the specified window is a top-level window, the handle identifies a top-level window.
+            If the specified window is a child window, the handle identifies a sibling window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_HWNDLAST">
+            <summary>
+            The retrieved handle identifies the window of the same type that is lowest in the Z order.
+            <para />
+            If the specified window is a topmost window, the handle identifies a topmost window.
+            If the specified window is a top-level window, the handle identifies a top-level window.
+            If the specified window is a child window, the handle identifies a sibling window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_HWNDNEXT">
+            <summary>
+            The retrieved handle identifies the window below the specified window in the Z order.
+            <para />
+            If the specified window is a topmost window, the handle identifies a topmost window.
+            If the specified window is a top-level window, the handle identifies a top-level window.
+            If the specified window is a child window, the handle identifies a sibling window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_HWNDPREV">
+            <summary>
+            The retrieved handle identifies the window above the specified window in the Z order.
+            <para />
+            If the specified window is a topmost window, the handle identifies a topmost window.
+            If the specified window is a top-level window, the handle identifies a top-level window.
+            If the specified window is a child window, the handle identifies a sibling window.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_OWNER">
+            <summary>
+            The retrieved handle identifies the specified window's owner window, if any.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_CHILD">
+            <summary>
+            The retrieved handle identifies the child window at the top of the Z order,
+            if the specified window is a parent window; otherwise, the retrieved handle is NULL.
+            The function examines only child windows of the specified window. It does not examine descendant windows.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GetWindowType.GW_ENABLEDPOPUP">
+            <summary>
+            The retrieved handle identifies the enabled popup window owned by the specified window (the
+            search uses the first such window found using GW_HWNDNEXT); otherwise, if there are no enabled
+            popup windows, the retrieved handle is that of the specified window.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.WS_">
+            <summary>
+            Window Styles.
+            The following styles can be specified wherever a window style is required. After the control has been created, these styles cannot be modified, except as noted.
+            https://www.autohotkey.com/docs/misc/Styles.htm
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.BS_">
+            <summary>
+            Window Styles.
+            The following styles can be specified wherever a window style is required. After the control has been created, these styles cannot be modified, except as noted.
+            https://www.autohotkey.com/docs/misc/Styles.htm
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.WS_EX_">
+            <summary>
+            Window style extended values, WS_EX_*
+            https://docs.microsoft.com/en-gb/windows/win32/winmsg/extended-window-styles
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.LAYOUT_">
+            <summary>
+            GDI device-context layout flags for <see cref="M:Krypton.Toolkit.PI.GetLayout(System.IntPtr)"/> / <see cref="M:Krypton.Toolkit.PI.SetLayout(System.IntPtr,System.UInt32)"/>.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.GDI_ERROR">
+            <summary>
+            Win32 <c>GDI_ERROR</c> return from GDI functions such as <see cref="M:Krypton.Toolkit.PI.GetLayout(System.IntPtr)"/>.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SC_.F_ISSECURE">
+            <summary>
+            SCF_ISSECURE
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.HT">
+            <summary>
+            Non-client hit test values, HT*
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.GWL_">
+            <summary>
+            GetWindowLongPtr values, GWL_*
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.HSHELL_REDRAW">
+            <summary>
+            https://msdn.microsoft.com/en-us/library/windows/desktop/ms644991(v=vs.85).aspx 
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.EM_GETPARAFORMAT">
+            <summary>Gets the paragraph formatting of the current selection (RichEdit).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.EM_SETPARAFORMAT">
+            <summary>Sets the paragraph formatting of the current selection (RichEdit).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.EM_SETTYPOGRAPHYOPTIONS">
+            <summary>Sets RichEdit typography options (advanced line breaking / justification).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.TO_ADVANCEDTYPOGRAPHY">
+            <summary>Enables advanced typography (required for paragraph justify).</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.PFM_ALIGNMENT">
+            <summary>PARAFORMAT.dwMask: wAlignment is valid.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.PFA_LEFT">
+            <summary>PARAFORMAT.wAlignment: left.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.PFA_RIGHT">
+            <summary>PARAFORMAT.wAlignment: right.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.PFA_CENTER">
+            <summary>PARAFORMAT.wAlignment: center.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.PFA_JUSTIFY">
+            <summary>PARAFORMAT.wAlignment: justify (RichEdit 3+).</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.IsKeyDown(System.Windows.Forms.Keys)">
+            <summary>
+            Is the specified key currently pressed down.
+            </summary>
+            <param name="key">Key to test.</param>
+            <returns>True if pressed; otherwise false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.IsKeyToggled(System.Windows.Forms.Keys)">
+            <summary>
+            Is the specified key currently toggled.
+            </summary>
+            <param name="key">Key to test.</param>
+            <returns>True if toggled; otherwise false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.GetWindowLong(System.IntPtr,Krypton.Toolkit.PI.GWL_)">
+            <summary>
+            Reads a window value. On 64-bit Windows, <c>GetWindowLong</c> is not exported from
+            user32.dll, so this routes through the 32/64-bit <c>GetWindowLongPtr</c> entry points.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.SetWindowLong(System.IntPtr,Krypton.Toolkit.PI.GWL_,System.UInt32)">
+            <summary>
+            Writes a window value. On 64-bit Windows, <c>SetWindowLong</c> is not exported from
+            user32.dll, so this routes through <see cref="M:Krypton.Toolkit.PI.SetWindowLongPtr(System.IntPtr,Krypton.Toolkit.PI.GWL_,System.IntPtr)"/>.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.GetWindow(System.IntPtr,Krypton.Toolkit.PI.GetWindowType)">
+            <summary>
+            Retrieves a handle to a window that has the specified relationship (Z-Order or owner) to the specified window.
+            </summary>
+            <remarks>The EnumChildWindows function is more reliable than calling GetWindow in a loop. An application that
+            calls GetWindow to perform this task risks being caught in an infinite loop or referencing a handle to a window
+            that has been destroyed.</remarks>
+            <param name="hWnd">A handle to a window. The window handle retrieved is relative to this window, based on the
+            value of the uCmd parameter.</param>
+            <param name="uCmd">The relationship between the specified window and the window whose handle is to be
+            retrieved.</param>
+            <returns>
+            If the function succeeds, the return value is a window handle. If no window exists with the specified relationship
+            to the specified window, the return value is NULL. To get extended error information, call GetLastError.
+            </returns>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.ExtractIconEx(System.String,System.Int32,System.IntPtr[],System.IntPtr[],System.Int32)">
+            <summary>
+            Array marshalling is not LibraryImport-friendly; keep DllImport on all TFMs.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.SHSTOCKICONINFO">
+            <summary>
+            Stock icon info with fixed path buffer for dual-path LibraryImport.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.SendMessageW(System.IntPtr,System.UInt32,System.IntPtr,System.String)">
+            <summary>
+            BCM / command-link note helpers (IntPtr handle; prefer over HandleRef local imports).
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.RectToRectangle(Krypton.Toolkit.PI.RECT)">
+            <summary>
+            Converts a native <see cref="T:Krypton.Toolkit.PI.RECT"/> to <see cref="T:System.Drawing.Rectangle"/> (LTRB).
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.DT_">
+            <summary>
+            DrawText / DrawTextEx format flags (subset used by native GDI text rendering).
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BKMODE_TRANSPARENT">
+            <summary>Background mode for <see cref="M:Krypton.Toolkit.PI.SetBkMode(System.IntPtr,System.Int32)"/> — leave background untouched.</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BKMODE_OPAQUE">
+            <summary>Background mode for <see cref="M:Krypton.Toolkit.PI.SetBkMode(System.IntPtr,System.Int32)"/> — fill with background color.</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.Dwm.DWM_SIT">
+            <summary>
+            Flags for DwmSetIconicThumbnail / DwmSetIconicLivePreviewBitmap.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.BlurParams">
+            <summary>
+            Contains members that specify the nature of a Gaussian blur.
+            </summary>
+            <remarks>Cannot be pinned with GCHandle due to bool value.</remarks>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BlurParams.Radius">
+            <summary>
+            Real number that specifies the blur radius (the radius of the Gaussian convolution kernel) in
+            pixels. The radius must be in the range 0 through 255. As the radius increases, the resulting
+            bitmap becomes more blurry.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.BlurParams.ExpandEdges">
+            <summary>
+            Boolean value that specifies whether the bitmap expands by an amount equal to the blur radius.
+            If TRUE, the bitmap expands by an amount equal to the radius so that it can have soft edges.
+            If FALSE, the bitmap remains the same size and the soft edges are clipped.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.GetNativeImage(System.Drawing.Bitmap)">
+            <summary>
+            Get the nativeImage field from the bitmap
+            </summary>
+            <param name="bitmap"></param>
+            <returns>IntPtr</returns>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.SHGFI_">
+            <summary>
+            Flags used with SHGetFileInfo to specify what information to retrieve.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.ICON">
+            <summary>Get icon</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.DISPLAYNAME">
+            <summary>Get display name</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.TYPENAME">
+            <summary>Get type name</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.ATTRIBUTES">
+            <summary>Get attributes</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.ICONLOCATION">
+            <summary>Get icon location</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.EXETYPE">
+            <summary>Return exe type</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.SYSICONINDEX">
+            <summary>Get system icon index</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.LINKOVERLAY">
+            <summary>Put a link overlay on icon</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.SELECTED">
+            <summary>Show icon in selected state</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.ATTR_SPECIFIED">
+            <summary>Get only specified attributes</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.LARGEICON">
+            <summary>Get large icon</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.SMALLICON">
+            <summary>Get small icon</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.OPENICON">
+            <summary>Get open icon</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.SHELLICONSIZE">
+            <summary>Get shell size icon</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.PIDL">
+            <summary>pszPath is a PIDL</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.USEFILEATTRIBUTES">
+            <summary>Use passed dwFileAttribute</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.ADDOVERLAYS">
+            <summary>Apply the appropriate overlays</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHGFI_.OVERLAYINDEX">
+            <summary>Get the index of the overlay</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.SHFILEINFO">
+            <summary>
+            Contains information about a file object.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHFILEINFO.hIcon">
+            <summary>A handle to the icon that represents the file</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHFILEINFO.iIcon">
+            <summary>The index of the icon image within the system image list</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHFILEINFO.dwAttributes">
+            <summary>An array of values that indicates the attributes of the file object</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHFILEINFO.szDisplayName">
+            <summary>A string that contains the name of the file as it appears in the Windows Shell, or the path and file name of the file that contains the icon representing the file</summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHFILEINFO.szTypeName">
+            <summary>A string that describes the type of file</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.SHCNE_">
+            <summary>
+            Win32 <c>SHCNE_*</c> event flags for <see cref="M:Krypton.Toolkit.PI.SHChangeNotify(System.UInt32,System.UInt32,System.IntPtr,System.IntPtr)"/>.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.SHCNF_">
+            <summary>
+            Win32 <c>SHCNF_*</c> flags for <see cref="M:Krypton.Toolkit.PI.SHChangeNotify(System.UInt32,System.UInt32,System.IntPtr,System.IntPtr)"/> item pointers and flush behaviour.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.SHCNF_.PATH">
+            <summary>Unicode path pointer; same value as <see cref="F:Krypton.Toolkit.PI.SHCNF_.PATHW"/>.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.FormatMessage(Krypton.Toolkit.PI.FORMAT_MESSAGE_,System.IntPtr,System.UInt32,System.UInt32,System.IntPtr@,System.UInt32,System.String[])">
+            <summary>
+            Return the length of the string
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.STYLESTRUCT">
+            <summary>
+            Passed as <c>lParam</c> for <see cref="F:Krypton.Toolkit.PI.WM_.STYLECHANGING"/> and <see cref="F:Krypton.Toolkit.PI.WM_.STYLECHANGED"/>.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.PARAFORMAT">
+            <summary>
+            RichEdit paragraph format (alignment and related paragraph properties).
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.MONITORINFO">
+            <summary>
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MONITORINFO.cbSize">
+            <summary>
+            </summary>            
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MONITORINFO.rcMonitor">
+            <summary>
+            </summary>            
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MONITORINFO.rcWork">
+            <summary>
+            </summary>            
+        </member>
+        <member name="F:Krypton.Toolkit.PI.MONITORINFO.dwFlags">
+            <summary>
+            </summary>            
+        </member>
+        <member name="F:Krypton.Toolkit.PI.THBN_CLICKED">
+            <summary>
+            Notification code sent in WM_COMMAND when a taskbar thumbnail toolbar button is clicked.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.THUMBBUTTONMASK">
+            <summary>
+            Mask flags for THUMBBUTTON; specifies which members contain valid data.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.THUMBBUTTONFLAGS">
+            <summary>
+            Flags controlling taskbar thumbnail button state and behavior.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.THUMBBUTTON">
+            <summary>
+            Structure defining a button in the taskbar thumbnail toolbar.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.ITaskbarList3">
+            <summary>
+            COM interface for Windows 7+ taskbar functionality including overlay icons and thumbnail toolbars.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.STPFLAG">
+            <summary>
+            Flags for <see cref="M:Krypton.Toolkit.PI.ITaskbarList4.SetTabProperties(System.IntPtr,Krypton.Toolkit.PI.STPFLAG)"/> controlling thumbnail and Peek behaviour.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.ITaskbarList4">
+            <summary>
+            COM interface extending <see cref="T:Krypton.Toolkit.PI.ITaskbarList3"/> with tab property control (Windows 7+).
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.TBPFLAG">
+            <summary>
+            Taskbar progress flag values.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.TaskbarList">
+            <summary>
+            CLSID for TaskbarList COM object.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.SetCurrentProcessExplicitAppUserModelID(System.String)">
+            <summary>
+            Assigns an explicit Application User Model ID to the current process.
+            Must be called before any UI is presented or jump list manipulation occurs.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.ICustomDestinationList">
+            <summary>
+            COM interface for Windows 7+ custom jump list functionality.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.KNOWNDESTCATEGORY">
+            <summary>
+            Known destination categories for jump lists.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.IObjectArray">
+            <summary>
+            COM interface for object arrays used in jump lists.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.IObjectCollection">
+            <summary>
+            COM interface for object collection used to build jump lists.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.IShellLinkW">
+            <summary>
+            COM interface for shell links used in jump lists.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.ShellLink">
+            <summary>
+            CLSID for ShellLink COM object.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.CustomDestinationList">
+            <summary>
+            CLSID for CustomDestinationList COM object.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.ObjectCollection">
+            <summary>
+            CLSID for ObjectCollection COM object (EnumerableObjectCollection).
+            Must use the class CLSID here, not the IObjectCollection interface IID (5632b1a4-e38a-400a-928a-d4cd63230295).
+            Using the interface GUID causes REGDB_E_CLASSNOTREG when instantiating—COM expects a creatable class, not an interface.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.IPropertyStore">
+            <summary>
+            IPropertyStore interface for setting shell item properties (e.g. PKEY_Title).
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.PROPERTYKEY">
+            <summary>
+            Property key structure for Windows Property System.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.PI.PROPVARIANT">
+            <summary>
+            PROPVARIANT structure for Windows Property System (minimal for string values).
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.PKEY_Title">
+            <summary>
+            PKEY_Title - System.Title property for jump list display names.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.VT_LPWSTR">
+            <summary>PROPVARIANT variant type for a task-allocator owned Unicode string.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.InitPropVariantFromString(System.String,Krypton.Toolkit.PI.PROPVARIANT@)">
+            <summary>
+            Managed equivalent of the <c>InitPropVariantFromString</c> helper from propvarutil.h. The Windows
+            SDK only supplies that helper as a header inline, so there is no export to bind against. The string
+            is allocated with the COM task allocator so that <see cref="M:Krypton.Toolkit.PI.PropVariantClear(Krypton.Toolkit.PI.PROPVARIANT@)"/> can release it.
+            </summary>
+        </member>
+        <member name="F:Krypton.Toolkit.PI.IID_IPropertyStore">
+            <summary>
+            IID for IPropertyStore interface.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.PI.TrySetShellLinkTitle(Krypton.Toolkit.PI.IShellLinkW,System.String)">
+            <summary>
+            Sets the display title on an IShellLink for jump list items. Uses IPropertyStore and PKEY_Title.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.SafeModuleHandle">
+            <summary>
+            Provides a safe handle wrapper for Windows module handles (HMODULE).
+            This class ensures proper cleanup of loaded library modules and prevents handle leaks.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.SafeModuleHandle.#ctor">
+            <summary>
+            Initializes a new instance of the SafeModuleHandle class.
+            A default constructor is required for P/Invoke to instantiate the class.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.SafeModuleHandle.ReleaseHandle">
+            <summary>
+            Releases the module handle by calling FreeLibrary.
+            </summary>
+            <returns>True if the handle was successfully released; otherwise, false.</returns>
+        </member>
+        <member name="T:Krypton.Interop.ImageresIconID">
+            <summary>
+            Image resource IDs found in imageres.dll
+            
+            This enum provides access to the comprehensive collection of system icons stored in Windows' imageres.dll.
+            These icons are used throughout the Windows operating system and provide a consistent visual language
+            for user interfaces. The icons are organized into logical categories for easier navigation and usage.
+            
+            Usage: Use with GraphicsExtensions.ExtractIconFromImageres() to extract icons at specific sizes.
+            Example: var shieldIcon = GraphicsExtensions.ExtractIconFromImageres(ImageresIconID.Shield, UACShieldIconSize.Medium);
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Shield">
+            <summary>Standard UAC shield icon - represents elevated permissions or security features</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ShieldAlt">
+            <summary>Alternative UAC shield icon - variant of the standard shield</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Lock">
+            <summary>Lock icon - represents security, protection, or locked state</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Unlock">
+            <summary>Unlock icon - represents unlocked state or removing security</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Key">
+            <summary>Key icon - represents authentication, access, or encryption</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.User">
+            <summary>Single user icon - represents individual user account or profile</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Users">
+            <summary>Multiple users icon - represents group of users or team</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.UserGroup">
+            <summary>User group icon - represents user groups or organizations</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Computer">
+            <summary>Computer icon - represents desktop computer or workstation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Network">
+            <summary>Network icon - represents network connection or internet</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.NetworkDrive">
+            <summary>Network drive icon - represents mapped network drive</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.NetworkFolder">
+            <summary>Network folder icon - represents shared network folder</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Folder">
+            <summary>Generic folder icon - represents directory or folder</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FolderOpen">
+            <summary>Open folder icon - represents expanded folder view</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FolderClosed">
+            <summary>Closed folder icon - represents collapsed folder view</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.File">
+            <summary>Generic file icon - represents document or file</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileText">
+            <summary>Text file icon - represents text document or source file</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileImage">
+            <summary>Image file icon - represents image file (JPG, PNG, etc.)</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileVideo">
+            <summary>Video file icon - represents video file (MP4, AVI, etc.)</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileAudio">
+            <summary>Audio file icon - represents audio file (MP3, WAV, etc.)</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileArchive">
+            <summary>Archive file icon - represents compressed file (ZIP, RAR, etc.)</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileCode">
+            <summary>Code file icon - represents source code file</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FilePdf">
+            <summary>PDF file icon - represents Adobe PDF document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileWord">
+            <summary>Word document icon - represents Microsoft Word document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileExcel">
+            <summary>Excel spreadsheet icon - represents Microsoft Excel document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FilePowerpoint">
+            <summary>PowerPoint presentation icon - represents Microsoft PowerPoint document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileAccess">
+            <summary>Access database icon - represents Microsoft Access database</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileOutlook">
+            <summary>Outlook icon - represents Microsoft Outlook email</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FilePublisher">
+            <summary>Publisher icon - represents Microsoft Publisher document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileVisio">
+            <summary>Visio diagram icon - represents Microsoft Visio diagram</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileOneNote">
+            <summary>OneNote icon - represents Microsoft OneNote notebook</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.FileProject">
+            <summary>Project icon - represents Microsoft Project document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Application">
+            <summary>Generic application icon - represents software program</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationAlt">
+            <summary>Alternative application icon - variant of generic app</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationGeneric">
+            <summary>Generic application icon - represents any software</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationSettings">
+            <summary>Settings icon - represents configuration or preferences</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationHelp">
+            <summary>Help icon - represents assistance or documentation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationInfo">
+            <summary>Information icon - represents info or details</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationWarning">
+            <summary>Warning icon - represents caution or alert</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationError">
+            <summary>Error icon - represents problem or failure</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationQuestion">
+            <summary>Question icon - represents inquiry or prompt</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationSecurity">
+            <summary>Security icon - represents protection or safety</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationUpdate">
+            <summary>Update icon - represents software update or refresh</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationInstall">
+            <summary>Install icon - represents software installation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationUninstall">
+            <summary>Uninstall icon - represents software removal</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationRepair">
+            <summary>Repair icon - represents fixing or maintenance</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationRestore">
+            <summary>Restore icon - represents recovery or rollback</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationBackup">
+            <summary>Backup icon - represents data backup or save</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationSync">
+            <summary>Sync icon - represents synchronization</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationShare">
+            <summary>Share icon - represents sharing or collaboration</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationPrint">
+            <summary>Print icon - represents printing or output</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationScan">
+            <summary>Scan icon - represents scanning or input</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationFax">
+            <summary>Fax icon - represents faxing or communication</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationEmail">
+            <summary>Email icon - represents electronic mail</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationCalendar">
+            <summary>Calendar icon - represents scheduling or dates</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationContacts">
+            <summary>Contacts icon - represents address book or people</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationTasks">
+            <summary>Tasks icon - represents to-do list or activities</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationNotes">
+            <summary>Notes icon - represents text notes or memos</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationJournal">
+            <summary>Journal icon - represents diary or log</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationCalculator">
+            <summary>Calculator icon - represents mathematical calculations</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationClock">
+            <summary>Clock icon - represents time or duration</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationAlarm">
+            <summary>Alarm icon - represents alerts or notifications</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationTimer">
+            <summary>Timer icon - represents countdown or stopwatch</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationStopwatch">
+            <summary>Stopwatch icon - represents timing or measurement</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationSchedule">
+            <summary>Schedule icon - represents planning or timeline</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationMeeting">
+            <summary>Meeting icon - represents conference or appointment</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationConference">
+            <summary>Conference icon - represents group meeting or call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationPresentation">
+            <summary>Presentation icon - represents slideshow or demo</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationDocument">
+            <summary>Document icon - represents text document</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationSpreadsheet">
+            <summary>Spreadsheet icon - represents data table or grid</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationDatabase">
+            <summary>Database icon - represents data storage or records</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationProject">
+            <summary>Project icon - represents project management</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationDiagram">
+            <summary>Diagram icon - represents visual diagram or chart</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationChart">
+            <summary>Chart icon - represents data visualization</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationGraph">
+            <summary>Graph icon - represents mathematical graph</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationReport">
+            <summary>Report icon - represents analysis or summary</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationForm">
+            <summary>Form icon - represents data entry or survey</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.ApplicationTemplate">
+            <summary>Template icon - represents reusable format</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPlay">
+            <summary>Play icon - represents media playback start</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPause">
+            <summary>Pause icon - represents media playback pause</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaStop">
+            <summary>Stop icon - represents media playback stop</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaNext">
+            <summary>Next icon - represents skip to next track</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPrevious">
+            <summary>Previous icon - represents skip to previous track</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaRewind">
+            <summary>Rewind icon - represents backward playback</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaFastForward">
+            <summary>Fast forward icon - represents forward playback</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaRecord">
+            <summary>Record icon - represents media recording</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaEject">
+            <summary>Eject icon - represents ejecting media</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaVolume">
+            <summary>Volume icon - represents audio volume control</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaVolumeMute">
+            <summary>Volume mute icon - represents muted audio</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaVolumeUp">
+            <summary>Volume up icon - represents increasing volume</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaVolumeDown">
+            <summary>Volume down icon - represents decreasing volume</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaMicrophone">
+            <summary>Microphone icon - represents audio input</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaMicrophoneMute">
+            <summary>Microphone mute icon - represents muted microphone</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaHeadphones">
+            <summary>Headphones icon - represents audio output device</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaSpeaker">
+            <summary>Speaker icon - represents audio output</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaCamera">
+            <summary>Camera icon - represents photo capture</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaVideo">
+            <summary>Video icon - represents video recording</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPhoto">
+            <summary>Photo icon - represents photograph</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPicture">
+            <summary>Picture icon - represents image or photo</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaGallery">
+            <summary>Gallery icon - represents photo collection</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaAlbum">
+            <summary>Album icon - represents photo album</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPlaylist">
+            <summary>Playlist icon - represents media playlist</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaLibrary">
+            <summary>Library icon - represents media library</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaStream">
+            <summary>Stream icon - represents media streaming</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaBroadcast">
+            <summary>Broadcast icon - represents live broadcast</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaPodcast">
+            <summary>Podcast icon - represents podcast content</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaRadio">
+            <summary>Radio icon - represents radio broadcast</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaTv">
+            <summary>TV icon - represents television</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaDvd">
+            <summary>DVD icon - represents DVD media</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaCd">
+            <summary>CD icon - represents compact disc</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaBluray">
+            <summary>Blu-ray icon - represents Blu-ray disc</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaUsb">
+            <summary>USB icon - represents USB storage</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaSd">
+            <summary>SD card icon - represents SD memory card</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaHdd">
+            <summary>Hard drive icon - represents HDD storage</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaSsd">
+            <summary>Solid state drive icon - represents SSD storage</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaCloud">
+            <summary>Cloud icon - represents cloud storage</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaOnline">
+            <summary>Online icon - represents internet connection</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaOffline">
+            <summary>Offline icon - represents no connection</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaSync">
+            <summary>Sync icon - represents media synchronization</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaDownload">
+            <summary>Download icon - represents file download</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaUpload">
+            <summary>Upload icon - represents file upload</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaShare">
+            <summary>Share icon - represents media sharing</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaBurn">
+            <summary>Burn icon - represents disc burning</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaRip">
+            <summary>Rip icon - represents media extraction</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaConvert">
+            <summary>Convert icon - represents media conversion</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaEdit">
+            <summary>Edit icon - represents media editing</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaCrop">
+            <summary>Crop icon - represents image cropping</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaResize">
+            <summary>Resize icon - represents image resizing</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaRotate">
+            <summary>Rotate icon - represents image rotation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaFlip">
+            <summary>Flip icon - represents image flipping</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaFilter">
+            <summary>Filter icon - represents image filtering</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaEffect">
+            <summary>Effect icon - represents media effects</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaOverlay">
+            <summary>Overlay icon - represents image overlay</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaWatermark">
+            <summary>Watermark icon - represents image watermark</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaSticker">
+            <summary>Sticker icon - represents digital sticker</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaEmoji">
+            <summary>Emoji icon - represents emoji or emoticon</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaGif">
+            <summary>GIF icon - represents animated GIF</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaMeme">
+            <summary>Meme icon - represents internet meme</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.MediaViral">
+            <summary>Viral icon - represents viral content</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.Communication">
+            <summary>Communication icon - represents general communication</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationEmail">
+            <summary>Email icon - represents electronic mail</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationSms">
+            <summary>SMS icon - represents text messaging</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationMms">
+            <summary>MMS icon - represents multimedia messaging</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationChat">
+            <summary>Chat icon - represents instant messaging</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationMessage">
+            <summary>Message icon - represents text message</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationInbox">
+            <summary>Inbox icon - represents incoming messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationOutbox">
+            <summary>Outbox icon - represents outgoing messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationSent">
+            <summary>Sent icon - represents sent messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDraft">
+            <summary>Draft icon - represents unsent message</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationSpam">
+            <summary>Spam icon - represents unwanted messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationJunk">
+            <summary>Junk icon - represents junk mail</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationArchive">
+            <summary>Archive icon - represents archived messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDelete">
+            <summary>Delete icon - represents message deletion</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationReply">
+            <summary>Reply icon - represents message reply</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationReplyAll">
+            <summary>Reply all icon - represents reply to all</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationForward">
+            <summary>Forward icon - represents message forwarding</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationRedirect">
+            <summary>Redirect icon - represents message redirection</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationSend">
+            <summary>Send icon - represents sending message</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationReceive">
+            <summary>Receive icon - represents receiving message</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationSync">
+            <summary>Sync icon - represents message synchronization</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDownload">
+            <summary>Download icon - represents downloading messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationUpload">
+            <summary>Upload icon - represents uploading messages</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationAttach">
+            <summary>Attach icon - represents file attachment</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDetach">
+            <summary>Detach icon - represents removing attachment</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationLink">
+            <summary>Link icon - represents hyperlink</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationUnlink">
+            <summary>Unlink icon - represents removing link</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationConnect">
+            <summary>Connect icon - represents establishing connection</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDisconnect">
+            <summary>Disconnect icon - represents ending connection</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationJoin">
+            <summary>Join icon - represents joining conversation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationLeave">
+            <summary>Leave icon - represents leaving conversation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationInvite">
+            <summary>Invite icon - represents invitation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationAccept">
+            <summary>Accept icon - represents accepting invitation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDecline">
+            <summary>Decline icon - represents declining invitation</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationBlock">
+            <summary>Block icon - represents blocking user</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationUnblock">
+            <summary>Unblock icon - represents unblocking user</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationMute">
+            <summary>Mute icon - represents muting notifications</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationUnmute">
+            <summary>Unmute icon - represents enabling notifications</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationCall">
+            <summary>Call icon - represents phone call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationEndCall">
+            <summary>End call icon - represents ending call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationAnswer">
+            <summary>Answer icon - represents answering call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationReject">
+            <summary>Reject icon - represents rejecting call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationHold">
+            <summary>Hold icon - represents putting call on hold</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationResume">
+            <summary>Resume icon - represents resuming call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationTransfer">
+            <summary>Transfer icon - represents call transfer</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationConference">
+            <summary>Conference icon - represents conference call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationVoicemail">
+            <summary>Voicemail icon - represents voice message</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationMissed">
+            <summary>Missed call icon - represents missed call</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationBusy">
+            <summary>Busy icon - represents busy status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationAvailable">
+            <summary>Available icon - represents available status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationAway">
+            <summary>Away icon - represents away status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationOffline">
+            <summary>Offline icon - represents offline status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationOnline">
+            <summary>Online icon - represents online status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationIdle">
+            <summary>Idle icon - represents idle status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationDnd">
+            <summary>Do not disturb icon - represents DND status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationStatus">
+            <summary>Status icon - represents user status</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationPresence">
+            <summary>Presence icon - represents presence indicator</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationProfile">
+            <summary>Profile icon - represents user profile</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationAvatar">
+            <summary>Avatar icon - represents user avatar</summary>
+        </member>
+        <member name="F:Krypton.Interop.ImageresIconID.CommunicationContact">
+            <summary>Contact icon - represents contact information</summary>
+        </member>
+        <member name="T:Krypton.Interop.NativeFunctions.OSVERSIONINFOEX">
+            <summary>
+            Contains operating system version information. The information includes major and minor version numbers, a build number, a platform identifier, 
+            and information about product suites and the latest Service Pack installed on the system. 
+            This structure is used with the RtlGetVersion, GetVersionEx and VerifyVersionInfo functions.
+            </summary>
+        </member>
+        <member name="T:Krypton.Interop.OSUtilities">
+            <summary>Gets access to specific information about the client operating system.</summary>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.IsWindowsSeven">
+            <summary>Gets a value indicating whether the client version is Windows 7.</summary>
+            <value><c>true</c> if the client version is Windows 7; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.IsWindowsEight">
+            <summary>Gets a value indicating whether the client version is Windows 8.</summary>
+            <value><c>true</c> if the client version is Windows 8; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.IsWindowsEightPointOne">
+            <summary>Gets a value indicating whether the client version is Windows 8.1.</summary>
+            <value><c>true</c> if the client version is Windows 8.1; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.IsWindowsTen">
+            <summary>Gets a value indicating whether the client version is Windows 10.</summary>
+            <value><c>true</c> if the client version is Windows 10; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.IsWindowsEleven">
+            <summary>Gets a value indicating whether the client version is Windows 11.</summary>
+            <value><c>true</c> if the client version is Windows 11; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.IsAtLeastWindowsEleven">
+            <summary>Gets a value indicating whether the client version is Windows 11.</summary>
+            <value><c>true</c> if the client version is Windows 11; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.Is64BitOperatingSystem">
+            <summary>Gets a value indicating whether the client is a 64 bit operating system.</summary>
+            <value><c>true</c> if the client is a 64 bit operating system; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Krypton.Interop.OSUtilities.OsVersionInfo">
+            <summary>OSVersionInfo data obtained from the Windows Api call RtlGetVersion.</summary>
+        </member>
+        <member name="M:Krypton.Interop.OSUtilities.Refresh">
+            <summary> Rereads the version info. </summary>
+        </member>
+        <member name="M:Krypton.Interop.OSUtilities.IsWindowsVersionExactly(System.Int32,System.Int32,System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <summary>
+            Determines whether the current operating system version is exactly the specified version.
+            </summary>
+            <param name="major">The major version number.</param>
+            <param name="minor">The minor version number.</param>
+            <param name="build">The build number.</param>
+            <param name="revision">The revision number.</param>
+            <returns><c>true</c> if the current operating system version is exactly the specified version; otherwise, <c>false</c>.</returns>
+        </member>
+        <member name="T:Krypton.Interop.OsVersionInfo">
+            <summary>
+            Version data obtained via the RtlGetVersion API call.<br/>
+            Used by static class OSUtilities
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_DATE_TIME_VALUE">
+            <summary>The default date and time value</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_UAC_SHIELD_ICON_CUSTOM_SIZE">
+            <summary>The default UAC shield icon custom size</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_MATERIAL_THEME_CORNER_ROUNDING_VALUE">
+            Used for 'Material' themes
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_PRIMARY_CORNER_ROUNDING_VALUE">
+            Used for the default control corners
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.UAC_SHIELD_ICON_ID">
+            <summary>The standard UAC shield icon ID in imageres.dll</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.UAC_SHIELD_ICON_ID_ALT">
+            <summary>The alternative UAC shield icon ID in imageres.dll</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.COMMAND_LINK_ARROW_ICON_ID">
+            <summary>
+            The command-link arrow icon resource ID in <c>shell32.dll</c>.
+            Present on Windows 10 and later; missing or mapped differently on Windows 7 / 8 / 8.1.
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.GLOBAL_BUTTON_PADDING">
+            <summary>The global button padding</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_COUNTDOWN_INTERVAL">
+            <summary>The default countdown interval</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_COUNTDOWN_VALUE">
+            <summary>The default countdown value</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.CURRENT_SUPPORTED_PALETTE_VERSION">
+            <summary>The current supported palette version</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_RAFTING_RIBBON_TAB_BACKGROUND_GRADIENT">
+            <summary>The default rafting ribbon tab background gradient</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.OFF_SCREEN_POSITION">
+            <summary>Windows convention for positioning windows off-screen (e.g. to hide them). Used when placing windows so they are not visible.</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_LATEST_EMOJI_LIST_URL">
+            <summary>The latest emoji list URL</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.DEFAULT_PUBLIC_EMOJI_LIST_URL">
+            <summary>The public emoji list URL</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticConstants.REQUIRED_TOOLBAR_IMAGE_COUNT">
+            <summary>The required toolbar image count</summary>
+        </member>
+        <member name="T:Krypton.Interop.SharedStaticFunctions">
+            <summary>
+            A static class that contains shared functions for the Krypton Toolkit.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.SharedStaticFunctions.VariableCannotBeNull(System.String)">
+            <summary>
+            Helper method that returns a generic message when a variable is null.
+            </summary>
+            <param name="variableName">Name of the variable to be inserted into the text.</param>
+            <returns>The message.</returns>
+        </member>
+        <member name="M:Krypton.Interop.SharedStaticFunctions.PropertyCannotBeNull(System.String)">
+            <summary>
+            Helper method that returns a generic message when a property is null.
+            </summary>
+            <param name="propertyName">Name of the property to be inserted into the text.</param>
+            <returns>The message.</returns>
+        </member>
+        <member name="M:Krypton.Interop.SharedStaticFunctions.ParameterCannotBeNull(System.String)">
+            <summary>
+            Helper method that returns a generic message when a parameter is null.
+            </summary>
+            <param name="parameterName">Name of the parameter to be inserted into the text.</param>
+            <returns>The message.</returns>
+        </member>
+        <member name="T:Krypton.Interop.SharedStaticVariables">
+            <summary>Provides a collection of static values, used within the toolkit.</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DEFAULT_HIGHLIGHT_DEBUGGING_COLOR">
+            <summary>The default highlight debugging color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.OS_MAJOR_VERSION">
+            <summary>The OS major version</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.EMPTY_COLOR">
+            <summary>The empty color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.TRANSPARENCY_KEY_COLOR">
+            <summary>The transparency key color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.TAB_ROW_GRADIENT_FIRST_COLOR">
+            <summary>The tab row gradient first color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DEFAULT_RIBBON_FILE_APP_TAB_BOTTOM_COLOR">
+            <summary>The default ribbon application button dark color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DEFAULT_RIBBON_FILE_APP_TAB_TOP_COLOR">
+            <summary>The default ribbon application button light color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DEFAULT_RIBBON_FILE_APP_TAB_TEXT_COLOR">
+            <summary>The default ribbon application button text color</summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DefaultGroupRowHeight">
+            <summary>
+            The default group row height
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.Office2013GroupRowHeight">
+            <summary>
+            The group row height for 2013 palettes
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DefaultOffsetHeight">
+            <summary>
+            The default offset height
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.Office2013OffsetHeight">
+            <summary>
+            The offset height for 2013 palettes
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.ImageOffsetWidth">
+            <summary>
+            The image offset width
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.GroupLevelMultiplier">
+            <summary>
+            The group level multiplier
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.GroupImageSide">
+            <summary>
+            The group image side size
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.DEFAULT_LONG_SEED_TEXT">
+            <summary>
+            The default long seed text
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.TOOLKIT_DLL_NAMES">
+            <summary>
+            The toolkit DLL names, used for version reporting and other internal uses. The order of the names in this array should be the same as the order of the versions in the GlobalStaticFunctions.GetToolkitVersion method.
+            </summary>
+        </member>
+        <member name="F:Krypton.Interop.SharedStaticVariables.SHOW_COLLECTION_EDITORS_IN_TASKBAR">
+            <summary>Should collection editors be shown in the taskbar</summary>
+        </member>
+        <member name="T:Krypton.Interop.ThrowHelper">
+            <summary>
+            Centralized throw helpers that keep exception construction on a cold path.
+            </summary>
+            <remarks>
+            Methods marked with <see cref="T:System.Diagnostics.CodeAnalysis.DoesNotReturnAttribute"/> only throw, which keeps calling methods
+            smaller and more likely to be inlined. Throw helpers also use <see cref="F:System.Runtime.CompilerServices.MethodImplOptions.NoInlining"/>
+            and <see cref="T:System.Diagnostics.StackTraceHiddenAttribute"/> so the cold path stays out of the hot method and stack traces.
+            Prefer <see cref="M:Krypton.Interop.ThrowHelper.ThrowIfNull(System.Object,System.String)"/> for statements,
+            <see cref="M:Krypton.Interop.ThrowHelper.ThrowIfNullOrWhiteSpace(System.String,System.String)"/> for required strings, and
+            <c>value ?? ThrowHelper.ThrowArgumentNullException(value)</c> for assignments
+            (<see cref="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute"/> supplies the parameter name).
+            Use <see cref="M:Krypton.Interop.ThrowHelper.ThrowNullReferenceException(System.String)"/> only when preserving an existing
+            <see cref="T:System.NullReferenceException"/> contract (for example with <see cref="T:Krypton.Interop.SharedStaticFunctions"/> messages).
+            Generic <c>T</c> overloads exist for expression contexts (<c>??</c>, switch expression arms).
+            Visible to sibling assemblies via <c>InternalsVisibleTo</c>; not part of the public API surface.
+            </remarks>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowIfNull(System.Object,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> when <paramref name="argument"/> is <see langword="null"/>.
+            </summary>
+            <param name="argument">The argument to validate.</param>
+            <param name="paramName">The parameter name; captured from the call site when omitted.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowIfNullOrWhiteSpace(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> when <paramref name="argument"/> is <see langword="null"/>,
+            or <see cref="T:System.ArgumentException"/> when it is empty or whitespace.
+            </summary>
+            <param name="argument">The argument to validate.</param>
+            <param name="paramName">The parameter name; captured from the call site when omitted.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> with no parameter name.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException(System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> for the specified parameter name.
+            </summary>
+            <param name="paramName">The name of the parameter that was <see langword="null"/>.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> with a parameter name and message.
+            </summary>
+            <param name="paramName">The name of the parameter that was <see langword="null"/>.</param>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException``1">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> with no parameter name for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException``1(``0,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> and satisfies expression forms such as
+            <c>value ?? ThrowHelper.ThrowArgumentNullException(value)</c>.
+            </summary>
+            <typeparam name="T">The expected non-null type of the expression.</typeparam>
+            <param name="argument">The null argument; used for type inference and parameter-name capture.</param>
+            <param name="paramName">The parameter name; captured from the call site when omitted.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+            <remarks>
+            For <see cref="T:System.String"/> operands, call with an explicit type argument
+            (<c>ThrowArgumentNullException&lt;string&gt;(value)</c>) so overload resolution does not
+            pick the void <see cref="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException(System.String)"/> helper.
+            Pass <paramref name="paramName"/> explicitly when the argument expression is not the
+            parameter name (for example <c>sender as T</c>).
+            </remarks>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException``1(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentNullException"/> with a message for expression forms.
+            </summary>
+            <typeparam name="T">The expected non-null type of the expression.</typeparam>
+            <param name="paramName">The name of the parameter that was <see langword="null"/>.</param>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentException(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentException"/> with the specified message and parameter name.
+            </summary>
+            <param name="message">The error message.</param>
+            <param name="paramName">The name of the parameter that caused the exception.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentException(System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentException"/> with the specified message.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentException``1(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="message">The error message.</param>
+            <param name="paramName">The name of the parameter that caused the exception.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> with no parameter name.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException(System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> for the specified parameter name.
+            </summary>
+            <param name="paramName">The name of the parameter that was out of range.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> with a parameter name and message.
+            </summary>
+            <param name="paramName">The name of the parameter that was out of range.</param>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException(System.String,System.Object,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> with an actual value and message.
+            </summary>
+            <param name="paramName">The name of the parameter that was out of range.</param>
+            <param name="actualValue">The value of the argument that caused the exception.</param>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException``1">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> for expression forms with no arguments.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> for expression forms (e.g. switch arms).
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="paramName">The name of the parameter that was out of range.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException``1(System.String,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> for expression forms with a message.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="paramName">The name of the parameter that was out of range.</param>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowArgumentOutOfRangeException``1(System.String,System.Object,System.String)">
+            <summary>
+            Throws <see cref="T:System.ArgumentOutOfRangeException"/> for expression forms with an actual value and message.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="paramName">The name of the parameter that was out of range.</param>
+            <param name="actualValue">The value of the argument that caused the exception.</param>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowInvalidOperationException(System.String)">
+            <summary>
+            Throws <see cref="T:System.InvalidOperationException"/> with the specified message.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowInvalidOperationException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.InvalidOperationException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNullReferenceException(System.String)">
+            <summary>
+            Throws <see cref="T:System.NullReferenceException"/> with the specified message.
+            </summary>
+            <param name="message">The error message (often from <see cref="T:Krypton.Interop.SharedStaticFunctions"/>).</param>
+            <remarks>
+            Prefer <see cref="M:Krypton.Interop.ThrowHelper.ThrowArgumentNullException(System.String)"/> for new parameter validation.
+            Use this only to preserve existing NRE behaviour at legacy call sites.
+            </remarks>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNullReferenceException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.NullReferenceException"/> for use in expressions that require a typed result.
+            </summary>
+            <typeparam name="T">The expected non-null type of the expression.</typeparam>
+            <param name="message">The error message (often from <see cref="T:Krypton.Interop.SharedStaticFunctions"/>).</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotSupportedException">
+            <summary>
+            Throws <see cref="T:System.NotSupportedException"/> with no message.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotSupportedException(System.String)">
+            <summary>
+            Throws <see cref="T:System.NotSupportedException"/> with the specified message.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotSupportedException``1">
+            <summary>
+            Throws <see cref="T:System.NotSupportedException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotSupportedException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.NotSupportedException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotImplementedException">
+            <summary>
+            Throws <see cref="T:System.NotImplementedException"/> with no message.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotImplementedException(System.String)">
+            <summary>
+            Throws <see cref="T:System.NotImplementedException"/> with the specified message.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotImplementedException``1">
+            <summary>
+            Throws <see cref="T:System.NotImplementedException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowNotImplementedException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.NotImplementedException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowObjectDisposedException(System.String)">
+            <summary>
+            Throws <see cref="T:System.ObjectDisposedException"/> for the specified object name.
+            </summary>
+            <param name="objectName">The name of the disposed object.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowObjectDisposedException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.ObjectDisposedException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="objectName">The name of the disposed object.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowInvalidCastException">
+            <summary>
+            Throws <see cref="T:System.InvalidCastException"/> with no message.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowInvalidCastException(System.String)">
+            <summary>
+            Throws <see cref="T:System.InvalidCastException"/> with the specified message.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowInvalidCastException``1">
+            <summary>
+            Throws <see cref="T:System.InvalidCastException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowInvalidCastException``1(System.String)">
+            <summary>
+            Throws <see cref="T:System.InvalidCastException"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="message">The error message.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowWin32Exception">
+            <summary>
+            Throws <see cref="T:System.ComponentModel.Win32Exception"/> using the last Win32 error.
+            </summary>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowWin32Exception(System.Int32)">
+            <summary>
+            Throws <see cref="T:System.ComponentModel.Win32Exception"/> for the specified error code.
+            </summary>
+            <param name="error">The Win32 error code.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowWin32Exception(System.String)">
+            <summary>
+            Throws <see cref="T:System.ComponentModel.Win32Exception"/> with a message (uses the last Win32 error).
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowWin32Exception``1">
+            <summary>
+            Throws <see cref="T:System.ComponentModel.Win32Exception"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="M:Krypton.Interop.ThrowHelper.ThrowWin32Exception``1(System.Int32)">
+            <summary>
+            Throws <see cref="T:System.ComponentModel.Win32Exception"/> for expression forms.
+            </summary>
+            <typeparam name="T">The expected type of the expression.</typeparam>
+            <param name="error">The Win32 error code.</param>
+            <returns>Never returns; the return type exists only for use in expressions.</returns>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.AllowNullAttribute">
+            <summary>Specifies that <see langword="null" /> is allowed as an input even if the corresponding type disallows it.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.DisallowNullAttribute">
+            <summary>Specifies that <see langword="null" /> is disallowed as an input even if the corresponding type allows it.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.MaybeNullAttribute">
+            <summary>Specifies that an output may be <see langword="null" /> even if the corresponding type disallows it.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.NotNullAttribute">
+            <summary>Specifies that an output is not <see langword="null" /> even if the corresponding type allows it. Specifies that an input argument was not <see langword="null" /> when the call returns.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute">
+            <summary>
+            Specifies that the output will not be null when the named parameter is <see langword="true"/>.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.#ctor(System.Boolean)">
+            <summary>Initializes a new instance of the <see cref="T:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute"/> class.</summary>
+            <param name="returnValue">The return value condition that guarantees a non-null output.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.ReturnValue">
+            <summary>Gets the return value condition.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.DoesNotReturnAttribute">
+            <summary>Applied to a method that will never return under any circumstance.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute">
+            <summary>Specifies that the method will not return if the associated Boolean parameter has the specified value.</summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute.#ctor(System.Boolean)">
+            <summary>Initializes a new instance of the <see cref="T:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute"/> class.</summary>
+            <param name="parameterValue">The condition parameter value that triggers an early exit / no return.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute.ParameterValue">
+            <summary>Gets the condition parameter value that causes the method not to return.</summary>
+        </member>
+        <member name="T:System.Diagnostics.StackTraceHiddenAttribute">
+            <summary>
+            Hides the attributed method or type from stack traces in debugging and exception reports.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute">
+            <summary>
+            Indicates that a parameter captures the expression passed for another parameter, including leading and trailing whitespace.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute"/> class.
+            </summary>
+            <param name="parameterName">The name of the parameter whose expression should be captured.</param>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute.ParameterName">
+            <summary>Gets the name of the parameter whose expression should be captured.</summary>
+        </member>
+    </members>
+</doc>

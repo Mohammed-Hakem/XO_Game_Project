@@ -1,0 +1,2965 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Krypton.Toolkit.Design</name>
+    </assembly>
+    <members>
+        <member name="M:Krypton.Toolkit.InternalKryptonCommandLinkButtonDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonButtonDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBorderEdgeDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonBorderEdgeDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBorderEdgeDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbItemDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbItemDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbItemDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonButtonDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonButtonDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCalcInputDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonCalcInputDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCalcInputDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckBoxDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonCheckBoxDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckButtonDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckedListBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckSetDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonColorButtonDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonColorButtonDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonComboBoxColumnDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonComboBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonComboBoxDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonComboBoxDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCommandDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuDesigner.Verbs">
+            <summary>
+            Gets the design-time verbs shown on the component context menu.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuDesigner.InsertStandardItems(Krypton.Toolkit.KryptonContextMenu,System.ComponentModel.Design.IDesignerHost,System.ComponentModel.Design.IComponentChangeService)">
+            <summary>
+            Inserts the standard Edit shortcut-menu items using the designer host when available.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuDesigner.EditItems(Krypton.Toolkit.KryptonContextMenu)">
+            <summary>
+            Opens the collection editor for <see cref="P:Krypton.Toolkit.KryptonContextMenu.Items"/>.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuItemDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuItemDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuItemDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuItemsDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuItemsDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuItemsDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCustomPaletteBaseDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDataGridViewDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonDataGridViewDesigner class.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerColumnDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerDesigner.SelectionRules">
+            <summary>
+            Defines identifiers that are used to indicate selection rules for a component.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDomainUpDownColumnDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDomainUpDownDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDomainUpDownDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDomainUpDownDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDomainUpDownDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDomainUpDownDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDomainUpDownDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDropButtonDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonDropButtonDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonFolderBrowserDialogDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonFormTitleBarDesigner.Verbs">
+            <summary>
+            Gets the design-time verbs supported by the component.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonFormTitleBarDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonFormTitleBarDesigner.ActionLists">
+            <summary>
+            Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonFormTitleBarDesigner.Dispose(System.Boolean)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonFormTitleBarDesigner.InsertStandardItems(Krypton.Toolkit.KryptonFormTitleBar,System.ComponentModel.Design.IDesignerHost,System.ComponentModel.Design.IComponentChangeService)">
+            <summary>
+            Inserts the standard button specs into <paramref name="titleBar"/> using the supplied
+            <paramref name="host"/> and notifies <paramref name="changeService"/> of the change.
+            Both the designer verb and the action-list verb delegate here so the logic lives in one place.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupBoxDesigner.CanParent(System.Windows.Forms.Control)">
+            <summary>
+            Indicates whether the specified control can be a child of the control managed by a designer.
+            </summary>
+            <param name="control">The Control to test.</param>
+            <returns>true if the specified control can be a child of the control managed by this designer; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupBoxDesigner.InternalControlDesigner(System.Int32)">
+            <summary>
+            Returns the internal control designer with the specified index in the ControlDesigner.
+            </summary>
+            <param name="internalControlIndex">A specified index to select the internal control designer. This index is zero-based.</param>
+            <returns>A ControlDesigner at the specified index.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupBoxDesigner.NumberOfInternalControlDesigners">
+            <summary>
+            Returns the number of internal control designers in the ControlDesigner.
+            </summary>
+            <returns>The number of internal control designers in the ControlDesigner.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupDesigner.CanParent(System.Windows.Forms.Control)">
+            <summary>
+            Indicates whether the specified control can be a child of the control managed by a designer.
+            </summary>
+            <param name="control">The Control to test.</param>
+            <returns>true if the specified control can be a child of the control managed by this designer; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupDesigner.InternalControlDesigner(System.Int32)">
+            <summary>
+            Returns the internal control designer with the specified index in the ControlDesigner.
+            </summary>
+            <param name="internalControlIndex">A specified index to select the internal control designer. This index is zero-based.</param>
+            <returns>A ControlDesigner at the specified index.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupDesigner.NumberOfInternalControlDesigners">
+            <summary>
+            Returns the number of internal control designers in the ControlDesigner.
+            </summary>
+            <returns>The number of internal control designers in the ControlDesigner.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupPanelDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate with the designer.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupPanelDesigner.CanBeParentedTo(System.ComponentModel.Design.IDesigner)">
+            <summary>
+            Indicates if this designer's control can be parented by the control of the specified designer.
+            </summary>
+            <param name="parentDesigner">The IDesigner that manages the control to check.</param>
+            <returns>true if the control managed by the specified designer can parent the control managed by this designer; otherwise, false.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupPanelDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupPanelDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupPanelDesigner.CanPaint">
+            <summary>
+            Should painting be performed for the selection glyph.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupPanelDesigner.SelectParentControl">
+            <summary>
+            Select the control that contains the group panel.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupPanelDesigner.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupPanelDesigner.PreFilterProperties(System.Collections.IDictionary)">
+            <summary>
+            Allows a designer to add to the set of properties that it exposes through a TypeDescriptor.
+            </summary>
+            <param name="properties">The properties for the class of the component.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupPanelDesigner.InheritanceAttribute">
+            <summary>
+            Gets an attribute that indicates the type of inheritance of the associated component.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderDesigner.Verbs">
+            <summary>
+            Gets the design-time verbs shown on the control context menu.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderDesigner.AddButtonSpec">
+            <summary>
+            Adds a sited <see cref="T:Krypton.Toolkit.ButtonSpecAny"/> to the header.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.CanParent(System.Windows.Forms.Control)">
+            <summary>
+            Indicates whether the specified control can be a child of the control managed by a designer.
+            </summary>
+            <param name="control">The Control to test.</param>
+            <returns>true if the specified control can be a child of the control managed by this designer; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.InternalControlDesigner(System.Int32)">
+            <summary>
+            Returns the internal control designer with the specified index in the ControlDesigner.
+            </summary>
+            <param name="internalControlIndex">A specified index to select the internal control designer. This index is zero-based.</param>
+            <returns>A ControlDesigner at the specified index.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.NumberOfInternalControlDesigners">
+            <summary>
+            Returns the number of internal control designers in the ControlDesigner.
+            </summary>
+            <returns>The number of internal control designers in the ControlDesigner.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupDesigner.Verbs">
+            <summary>
+            Gets the design-time verbs shown on the control context menu.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.TogglePrimaryHeader">
+            <summary>
+            Toggles visibility of the primary header.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.ToggleSecondaryHeader">
+            <summary>
+            Toggles visibility of the secondary header.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupDesigner.AddButtonSpec">
+            <summary>
+            Adds a sited <see cref="T:Krypton.Toolkit.ButtonSpecHeaderGroup"/> to the header group.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHScrollBarDesigner.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Krypton.Toolkit.KryptonHScrollBarDesigner" /> class.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLabelDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonLabelDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLinkLabelDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonLabelDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLinkWrapLabelDesigner.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Krypton.Toolkit.KryptonLinkWrapLabelDesigner" /> class.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkWrapLabelDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonListBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonListViewDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListViewDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonManagerDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonManagerDesigner.Verbs">
+            <summary>
+            Gets the design-time verbs shown on the component context menu.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonManagerDesigner.Dispose(System.Boolean)">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMaskedTextBoxColumnDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMaskedTextBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMaskedTextBoxDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMaskedTextBoxDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonMenuBarDesigner">
+            <summary>
+            Designer for <see cref="T:Krypton.Toolkit.KryptonMenuBar"/>.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMenuBarDesigner.Initialize(System.ComponentModel.IComponent)">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMenuBarDesigner.Verbs">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMenuBarDesigner.ActionLists">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMenuBarDesigner.AssociatedComponents">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMenuBarDesigner.Dispose(System.Boolean)">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMenuBarDesigner.InsertStandardItems(Krypton.Toolkit.KryptonMenuBar,System.ComponentModel.Design.IDesignerHost,System.ComponentModel.Design.IComponentChangeService)">
+            <summary>
+            Inserts standard File / Edit / Tools / Help items using the designer host when available.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMonthCalendarDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarDesigner.SelectionRules">
+            <summary>
+            Defines identifiers that are used to indicate selection rules for a component.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMonthCalendarDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases all resources used by the component. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMonthCalendarDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMonthCalendarDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonNumericUpDownColumnDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonNumericUpDownDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonNumericUpDownDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonNumericUpDownDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonOpenFileDialogDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonPanelDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonPanelDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonPanelDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonPanelDesigner.OnPaintAdornments(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            Receives a call when the control that the designer is managing has painted its surface so the designer can paint any additional adornments on top of the control.
+            </summary>
+            <param name="pe">A PaintEventArgs the designer can use to draw on the control.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonPropertyGridDesigner.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Krypton.Toolkit.KryptonPropertyGridDesigner" /> class.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonPropertyGridDesigner.ActionLists">
+            <summary>Gets the design-time action lists supported by the component associated with the designer.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRadioButtonDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonRadioButtonDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRatingDesigner.Initialize(System.ComponentModel.IComponent)">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingDesigner.SelectionRules">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingDesigner.ActionLists">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRichTextBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRichTextBoxDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSaveFileDialogDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonScrollBarDesigner.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Krypton.Toolkit.KryptonScrollBarDesigner" /> class.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSeparatorDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonSeparatorDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSeparatorDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate with the designer.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerDesigner.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerDesigner.CanParent(System.Windows.Forms.Control)">
+            <summary>
+            Indicates whether the specified control can be a child of the control managed by a designer.
+            </summary>
+            <param name="control">The Control to test.</param>
+            <returns>true if the specified control can be a child of the control managed by this designer; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerDesigner.InternalControlDesigner(System.Int32)">
+            <summary>
+            Returns the internal control designer with the specified index in the ControlDesigner.
+            </summary>
+            <param name="internalControlIndex">A specified index to select the internal control designer. This index is zero-based.</param>
+            <returns>A ControlDesigner at the specified index.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerDesigner.NumberOfInternalControlDesigners">
+            <summary>
+            Returns the number of internal control designers in the ControlDesigner.
+            </summary>
+            <returns>The number of internal control designers in the ControlDesigner.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitContainerDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerDesigner.OnDragEnter(System.Windows.Forms.DragEventArgs)">
+            <summary>
+            Raises the DragEnter event.
+            </summary>
+            <param name="de">A DragEventArgs that contains the event data.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitterPanelDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate with the designer.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitterPanelDesigner.CanBeParentedTo(System.ComponentModel.Design.IDesigner)">
+            <summary>
+            Indicates if this designer's control can be parented by the control of the specified designer.
+            </summary>
+            <param name="parentDesigner">The IDesigner that manages the control to check.</param>
+            <returns>true if the control managed by the specified designer can parent the control managed by this designer; otherwise, false.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitterPanelDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitterPanelDesigner.CanPaint">
+            <summary>
+            Should painting be performed for the selection glyph.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitterPanelDesigner.SelectParentControl">
+            <summary>
+            Select the control that contains the group panel.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitterPanelDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases the resources used by the KryptonSplitterPanelDesigner. 
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitterPanelDesigner.OnPaintAdornments(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            Receives a call when the control that the designer is managing has painted its surface so the designer can paint any additional adornments on top of the control.
+            </summary>
+            <param name="pe">A PaintEventArgs the designer can use to draw on the control.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitterPanelDesigner.PreFilterProperties(System.Collections.IDictionary)">
+            <summary>
+            Allows a designer to add to the set of properties that it exposes through a TypeDescriptor.
+            </summary>
+            <param name="properties">The properties for the class of the component.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitterPanelDesigner.InheritanceAttribute">
+            <summary>
+            Gets an attribute that indicates the type of inheritance of the associated component.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonStubDesigner">
+            <summary>
+            A designer stub derived from ControlDesigner with no further functionality.<br/>
+            Can be used to add to classes that inherit an unwanted or incompatible designer and disables the inherited action list a control can have at design time.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonTagInputDesigner">
+            <summary>
+            Designer for <see cref="T:Krypton.Toolkit.KryptonTagInput"/>. Children are owned by the control and are not dropped at design time.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTagInputDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the <see cref="T:Krypton.Toolkit.KryptonTagInputDesigner"/> class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputDesigner.SelectionRules">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputDesigner.ActionLists">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTextBoxColumnDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxColumnDesigner.AssociatedComponents">
+            <summary>
+            No extra associated components for column-level specs (serialized as content).
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTextBoxDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxDesigner.AssociatedComponents">
+            <summary>
+            Gets the collection of components associated with the component managed by the designer.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTextBoxDesigner.GetHitTest(System.Drawing.Point)">
+            <summary>
+            Indicates whether a mouse click at the specified point should be handled by the control.
+            </summary>
+            <param name="point">A Point indicating the position at which the mouse was clicked, in screen coordinates.</param>
+            <returns>true if a click at the specified point is to be handled by the control; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTextBoxDesigner.OnMouseLeave">
+            <summary>
+            Receives a call when the mouse leaves the control. 
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTrackBarDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarDesigner.SelectionRules">
+            <summary>
+            Gets the selection rules that indicate the movement capabilities of a component.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTreeViewDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonWebBrowserDesigner.Initialize(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes the designer with the specified component.
+            </summary>
+            <param name="component">The IComponent to associate the designer with.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonWrapLabelDesigner.#ctor">
+            <summary>
+            Initialize a new instance of the KryptonWrapLabelDesigner class.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonWrapLabelDesigner.ActionLists">
+            <summary>
+             Gets the design-time action lists supported by the component associated with the designer.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.ScrollBarControlDesigner">
+            <summary>
+            The designer for the <see cref="T:Krypton.Toolkit.KryptonScrollBar"/> control.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.ScrollBarControlDesigner.SelectionRules">
+            <summary>
+            Gets the <see cref="P:Krypton.Toolkit.ScrollBarControlDesigner.SelectionRules"/> for the control.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.ScrollBarControlDesigner.PreFilterProperties(System.Collections.IDictionary)">
+            <summary>
+            Prefilters the properties so that unnecessary properties are hidden
+            in the property browser of Visual Studio.
+            </summary>
+            <param name="properties">The property dictionary.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.#ctor(Krypton.Toolkit.InternalKryptonCommandLinkButtonDesigner)">
+            <summary>
+            Initialize a new instance of the InternalKryptonButtonActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.ButtonStyle">
+            <summary>
+            Gets and sets the button style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.Heading">
+            <summary>
+            Gets and sets the button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.Description">
+            <summary>
+            Gets and sets the extra button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.Image">
+            <summary>
+            Gets and sets the button image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.InternalKryptonCommandLinkButtonActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBorderEdgeActionList.#ctor(Krypton.Toolkit.KryptonBorderEdgeDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonBorderEdgeActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBorderEdgeActionList.BorderStyle">
+            <summary>
+            Gets and sets the border style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBorderEdgeActionList.AutoSize">
+            <summary>
+            Gets and sets the auto size property.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBorderEdgeActionList.Dock">
+            <summary>
+            Gets and sets the docking property.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBorderEdgeActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBorderEdgeActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbActionList.#ctor(Krypton.Toolkit.KryptonBreadCrumbDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonBreadCrumbActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbActionList.ControlBackStyle">
+            <summary>
+            Gets and sets the background drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbActionList.ControlBorderStyle">
+            <summary>
+            Gets and sets the border drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbActionList.CrumbButtonStyle">
+            <summary>
+            Gets and sets the crumb drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonBreadCrumbActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonBreadCrumbActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonButtonActionList.#ctor(Krypton.Toolkit.KryptonButtonDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonButtonActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.ButtonStyle">
+            <summary>
+            Gets and sets the button style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.DialogResult">
+            <summary>Gets or sets the dialog result.</summary>
+            <value>The dialog result.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.IsSelectable">
+            <summary>Gets or sets a value indicating whether the button is selectable.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.KryptonContextMenu">
+            <summary>Gets or sets the krypton context menu.</summary>
+            <value>The krypton context menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.Text">
+            <summary>
+            Gets and sets the button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.ExtraText">
+            <summary>
+            Gets and sets the extra button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.Image">
+            <summary>
+            Gets and sets the button image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonButtonActionList.UseAsUACElevatedButton">
+            <summary>Gets or sets a value indicating whether [use as uac elevated button].</summary>
+            <value><c>true</c> if [use as uac elevated button]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonButtonActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCalcInputActionList.#ctor(Krypton.Toolkit.KryptonCalcInputDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCalcInputActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckBoxActionList.#ctor(Krypton.Toolkit.KryptonCheckBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCheckBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.Checked">
+            <summary>
+            Gets and sets a value indicating if the check box is checked.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.CheckState">
+            <summary>
+            Gets and sets the checked state.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.ThreeState">
+            <summary>
+            Gets and sets a value indicating if the check box should be three state.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.AutoCheck">
+            <summary>
+            Gets and sets a value indicating if the check box should be three state.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.LabelStyle">
+            <summary>
+            Gets and sets the label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.Text">
+            <summary>
+            Gets and sets the checkbox text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.ExtraText">
+            <summary>
+            Gets and sets the extra checkbox text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.Image">
+            <summary>
+            Gets and sets the checkbox image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.LongTextTrim">
+            <summary>Gets or sets the long text trim.</summary>
+            <value>The long text trim.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckBoxActionList.ShortTextTrim">
+            <summary>Gets or sets the short text trim.</summary>
+            <value>The short text trim.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckButtonActionList.#ctor(Krypton.Toolkit.KryptonCheckButtonDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCheckButtonActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckButtonActionList.Checked">
+            <summary>
+            Gets and sets the checked state.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckButtonActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckedListBoxActionList.#ctor(Krypton.Toolkit.KryptonCheckedListBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCheckedListBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.ItemStyle">
+            <summary>
+            Gets and sets the style used for list items.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.BackStyle">
+            <summary>
+            Gets and sets the background drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.BorderStyle">
+            <summary>
+            Gets and sets the border drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.SelectionMode">
+            <summary>
+            Gets and sets the selection mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.Sorted">
+            <summary>
+            Gets and sets the selection mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.CheckOnClick">
+            <summary>
+            Gets and sets the check on click setting.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonCheckedListBoxActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckedListBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckSetActionList.#ctor(Krypton.Toolkit.KryptonCheckSetDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCheckSetActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCheckSetActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonColorButtonActionList.#ctor(Krypton.Toolkit.KryptonColorButtonDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonColorButtonActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.ButtonStyle">
+            <summary>
+            Gets and sets the button style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.ButtonOrientation">
+            <summary>
+            Gets and sets the visual button orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.SelectedColour">
+            <summary>Gets or sets the selected colour.</summary>
+            <value>The selected colour.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.DropDownPosition">
+            <summary>
+            Gets and sets the visual drop-down position.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.DropDownOrientation">
+            <summary>
+            Gets and sets the visual drop-down orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.Splitter">
+            <summary>
+            Gets and sets the splitter or drop-down functionality.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.Text">
+            <summary>
+            Gets and sets the button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.ExtraText">
+            <summary>
+            Gets and sets the extra button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.Image">
+            <summary>
+            Gets and sets the button image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.AllowFullOpen">
+            <summary>
+            Gets or sets a value indicating whether [allow full open].
+            </summary>
+            <value>
+              <c>true</c> if [allow full open]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.SelectedRect">
+            <summary>
+            Gets or sets the selected rect.
+            </summary>
+            <value>
+            The selected rect.
+            </value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonColorButtonActionList.IsSelectable">
+            <summary>
+            Gets or sets a value indicating whether the button can receive focus when clicked.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonColorButtonActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonComboBoxActionList.#ctor(Krypton.Toolkit.KryptonComboBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonComboBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxActionList.DropDownStyle">
+            <summary>Gets or sets the drop-down style.</summary>
+            <value>The drop-down style.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxActionList.InputControlStyle">
+            <summary>
+            Gets and sets the input control style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonComboBoxActionList.Font">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonComboBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCommandActionList.#ctor(Krypton.Toolkit.KryptonCommandDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCommandActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCommandActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuActionList.#ctor(Krypton.Toolkit.KryptonContextMenuDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonContextMenuActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonContextMenuActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonContextMenuActionList.Items">
+            <summary>
+            Gets the items collection.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCustomPaletteBaseActionList.#ctor(Krypton.Toolkit.KryptonCustomPaletteBaseDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCustomPaletteBaseActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonCustomPaletteBaseActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerActionList.#ctor(Krypton.Toolkit.KryptonDateTimePickerDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonDateTimePickerActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.Format">
+            <summary>
+            Gets and sets the display format.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.CalendarView">
+            <summary>
+            Gets and sets the calendar view used to choose a date.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.ShowUpDown">
+            <summary>
+            Gets and sets the display of up/down buttons.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.ShowCheckBox">
+            <summary>
+            Gets and sets the display of a check box.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.Checked">
+            <summary>
+            Gets and sets the checked state of the check box.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDateTimePickerActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDateTimePickerActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDomainUpDownActionList.#ctor(Krypton.Toolkit.KryptonDomainUpDownDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonDomainUpDownActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDomainUpDownActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDomainUpDownActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDomainUpDownActionList.InputControlStyle">
+            <summary>
+            Gets and sets the input control style.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDomainUpDownActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDropButtonActionList.#ctor(Krypton.Toolkit.KryptonDropButtonDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonDropButtonActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.ButtonStyle">
+            <summary>
+            Gets and sets the button style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.ButtonOrientation">
+            <summary>
+            Gets and sets the visual button orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.DropDownPosition">
+            <summary>
+            Gets and sets the visual drop-down position.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.DropDownOrientation">
+            <summary>
+            Gets and sets the visual drop-down orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.Splitter">
+            <summary>
+            Gets and sets the splitter or drop-down functionality.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.Text">
+            <summary>
+            Gets and sets the button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.ExtraText">
+            <summary>
+            Gets and sets the extra button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.Image">
+            <summary>
+            Gets and sets the button image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDropButtonActionList.IsSelectable">
+            <summary>
+            Gets or sets a value indicating whether the button can receive focus when clicked.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDropButtonActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonFormTitleBarActionList.#ctor(Krypton.Toolkit.KryptonFormTitleBarDesigner)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Krypton.Toolkit.KryptonFormTitleBarActionList"/> class.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonFormTitleBarActionList.GetSortedActionItems">
+            <inheritdoc/>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonFormTitleBarActionList.ButtonSpecs">
+            <summary>Gets the button-spec collection.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonFormTitleBarActionList.MenuStrip">
+            <summary>Gets or sets the optional source <see cref="P:Krypton.Toolkit.KryptonFormTitleBarActionList.MenuStrip"/>.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonFormTitleBarActionList.HideSourceMenuStrip">
+            <summary>Gets or sets whether the source strip is hidden when bound.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupActionList.#ctor(Krypton.Toolkit.KryptonGroupDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonGroupActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupActionList.GroupBackStyle">
+            <summary>
+            Gets and sets the group background style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupActionList.GroupBorderStyle">
+            <summary>
+            Gets and sets the group border style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupBoxActionList.#ctor(Krypton.Toolkit.KryptonGroupBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonGroupBoxDesigner class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.GroupBackStyle">
+            <summary>
+            Gets and sets the group background style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.GroupBorderStyle">
+            <summary>
+            Gets and sets the group border style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.CaptionStyle">
+            <summary>
+            Gets and sets the group box label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.CaptionEdge">
+            <summary>
+            Gets and sets the caption edge.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.CaptionOverlap">
+            <summary>
+            Gets and sets the caption overlap.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.Description">
+            <summary>Gets or sets the description.</summary>
+            <value>The description.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.Heading">
+            <summary>Gets or sets the heading.</summary>
+            <value>The heading.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.Image">
+            <summary>Gets or sets the image.</summary>
+            <value>The image.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the State Common Long Text Font.</summary>
+            <value>The State Common Long Text Font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonGroupBoxActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the State Common Short Text Font.</summary>
+            <value>The State Common Short Text Font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonGroupBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderActionList.#ctor(Krypton.Toolkit.KryptonHeaderDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonHeaderActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderActionList.HeaderStyle">
+            <summary>
+            Gets and sets the header style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderActionList.Heading">
+            <summary>
+            Gets and sets the header text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderActionList.Description">
+            <summary>
+            Gets and sets the header description text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderActionList.Image">
+            <summary>
+            Gets and sets the header image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupActionList.#ctor(Krypton.Toolkit.KryptonHeaderGroupDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonHeaderGroupActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.GroupBackStyle">
+            <summary>
+            Gets and sets the group background style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.GroupBorderStyle">
+            <summary>
+            Gets and sets the group border style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.HeaderStylePrimary">
+            <summary>
+            Gets and sets the primary header style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.HeaderStyleSecondary">
+            <summary>
+            Gets and sets the secondary header style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.HeaderPositionPrimary">
+            <summary>
+            Gets and sets the primary header position.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.HeaderPositionSecondary">
+            <summary>
+            Gets and sets the secondary header position.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonHeaderGroupActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHeaderGroupActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonHScrollBarActionList.GetSortedActionItems">
+            <summary>Returns the collection of <see cref="T:System.ComponentModel.Design.DesignerActionItem">DesignerActionItem</see> objects contained in the list.</summary>
+            <returns>A <see cref="T:System.ComponentModel.Design.DesignerActionItem">DesignerActionItem</see> array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLabelActionList.#ctor(Krypton.Toolkit.KryptonLabelDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonLabelActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.LabelStyle">
+            <summary>
+            Gets and sets the label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.Text">
+            <summary>
+            Gets and sets the label text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.ExtraText">
+            <summary>
+            Gets and sets the extra label text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.Image">
+            <summary>
+            Gets and sets the label image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLabelActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLabelActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLinkLabelActionList.#ctor(Krypton.Toolkit.KryptonLinkLabelDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonLinkLabelActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.LabelStyle">
+            <summary>
+            Gets and sets the link label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.LinkBehavior">
+            <summary>
+            Gets and sets the link behavior.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.LinkVisited">
+            <summary>
+            Gets and sets the link visited.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.Text">
+            <summary>
+            Gets and sets the link label text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.ExtraText">
+            <summary>
+            Gets and sets the extra link label text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.Image">
+            <summary>
+            Gets and sets the link label image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkLabelActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLinkLabelActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLinkWrapLabelActionList.#ctor(Krypton.Toolkit.KryptonLinkWrapLabelDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonLinkWrapLabelActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkWrapLabelActionList.LabelStyle">
+            <summary>
+            Gets and sets the label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkWrapLabelActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonLinkWrapLabelActionList.Font">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonLinkWrapLabelActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonListBoxActionList.#ctor(Krypton.Toolkit.KryptonListBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonListBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.ItemStyle">
+            <summary>
+            Gets and sets the syle used for list items.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.BackStyle">
+            <summary>
+            Gets and sets the background drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.BorderStyle">
+            <summary>
+            Gets and sets the border drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.SelectionMode">
+            <summary>
+            Gets and sets the selection mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.Sorted">
+            <summary>
+            Gets and sets the selection mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListBoxActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonListBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonListViewActionList.#ctor(Krypton.Toolkit.KryptonListViewDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonCheckedListBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonListViewActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonListViewActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonManagerActionList.#ctor(Krypton.Toolkit.KryptonManagerDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonManagerActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonManagerActionList.GlobalPaletteMode">
+            <summary>
+            Gets and sets the global palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonManagerActionList.TranslationsCulture">
+            <summary>
+            Gets and sets the designer UI culture used for toolkit translations preview.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonManagerActionList.UseWindowsLanguagePackStrings">
+            <summary>
+            Gets and sets whether matching toolkit strings prefer text from the installed Windows language pack.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonManagerActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMaskedTextBoxActionList.#ctor(Krypton.Toolkit.KryptonMaskedTextBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonMaskedTextBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxActionList.InputControlStyle">
+            <summary>
+            Gets and sets the input control style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxActionList.Mask">
+            <summary>
+            Gets and sets the input mask.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMaskedTextBoxActionList.Font">
+            <value>The text box font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMaskedTextBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonMenuBarActionList">
+            <summary>
+            Action list for the <see cref="T:Krypton.Toolkit.KryptonMenuBar"/> designer.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMenuBarActionList.#ctor(Krypton.Toolkit.KryptonMenuBarDesigner)">
+            <summary>
+            Initialize a new instance of the <see cref="T:Krypton.Toolkit.KryptonMenuBarActionList"/> class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMenuBarActionList.GetSortedActionItems">
+            <inheritdoc />
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMenuBarActionList.Items">
+            <summary>
+            Gets the top-level item collection.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMonthCalendarActionList.#ctor(Krypton.Toolkit.KryptonMonthCalendarDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonMonthCalendarActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.MaxSelectionCount">
+            <summary>
+            Gets and sets the maximum selection count.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.CalendarView">
+            <summary>
+            Gets and sets the calendar view used to choose a date.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.ShowToday">
+            <summary>
+            Gets and sets the today button.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.ShowTodayCircle">
+            <summary>
+            Gets and sets the today entry circled.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.ShowWeekNumbers">
+            <summary>
+            Gets and sets the display of week numbers.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.DayStateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonMonthCalendarActionList.DayStateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonMonthCalendarActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonNumericUpDownActionList.#ctor(Krypton.Toolkit.KryptonNumericUpDownDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonNumericUpDownActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.InputControlStyle">
+            <summary>
+            Gets and sets the input control style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.Increment">
+            <summary>
+            Gets and sets the increment value of the control.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.Maximum">
+            <summary>
+            Gets and sets the increment value of the control.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.Minimum">
+            <summary>
+            Gets and sets the increment value of the control.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonNumericUpDownActionList.Font">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonNumericUpDownActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonPanelActionList.#ctor(Krypton.Toolkit.KryptonPanelDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonPanelActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonPanelActionList.PanelBackStyle">
+            <summary>
+            Gets and sets the panel background style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonPanelActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonPanelActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRadioButtonActionList.#ctor(Krypton.Toolkit.KryptonRadioButtonDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonRadioButtonActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.Checked">
+            <summary>
+            Gets and sets a value indicating if the radio button is checked.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.AutoCheck">
+            <summary>
+            Gets and sets a value indicating if the radio button should be three state.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.LabelStyle">
+            <summary>
+            Gets and sets the label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.Text">
+            <summary>
+            Gets and sets the radio button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.ExtraText">
+            <summary>
+            Gets and sets the extra radio button text.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.Image">
+            <summary>
+            Gets and sets the radio button image.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRadioButtonActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRadioButtonActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRatingActionList.#ctor(Krypton.Toolkit.KryptonRatingDesigner)">
+            <summary>
+            Initialize a new instance of the <see cref="T:Krypton.Toolkit.KryptonRatingActionList"/> class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingActionList.Value">
+            <summary>
+            Gets and sets the current rating.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingActionList.Maximum">
+            <summary>
+            Gets and sets the number of glyphs.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingActionList.Precision">
+            <summary>
+            Gets and sets how values snap and fill.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingActionList.ReadOnly">
+            <summary>
+            Gets and sets whether the user can change the rating.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingActionList.Glyph">
+            <summary>
+            Gets and sets the glyph drawn for each rating item.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRatingActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRatingActionList.GetSortedActionItems">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRichTextBoxActionList.#ctor(Krypton.Toolkit.KryptonRichTextBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonRichTextBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxActionList.InputControlStyle">
+            <summary>
+            Gets and sets the input control style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxActionList.Multiline">
+            <summary>
+            Gets and sets the Multiline mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxActionList.WordWrap">
+            <summary>
+            Gets and sets the WordWrap mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonRichTextBoxActionList.Font">
+            <value>The rich text box font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonRichTextBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonScrollBarActionList.Orientation">
+            <summary>Gets or sets the orientation of the scrollbar.</summary>
+            <value>The orientation.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonScrollBarActionList.GetSortedActionItems">
+            <summary>Returns the collection of <see cref="T:System.ComponentModel.Design.DesignerActionItem">DesignerActionItem</see> objects contained in the list.</summary>
+            <returns>A <see cref="T:System.ComponentModel.Design.DesignerActionItem">DesignerActionItem</see> array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSeparatorActionList.#ctor(Krypton.Toolkit.KryptonSeparatorDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonSeparatorActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSeparatorActionList.SeparatorStyle">
+            <summary>
+            Gets and sets the separator style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSeparatorActionList.Orientation">
+            <summary>
+            Gets and sets the visual orientation.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSeparatorActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSeparatorActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerActionList.#ctor(Krypton.Toolkit.KryptonSplitContainerDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonSplitContainerActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitContainerActionList.ContainerBackStyle">
+            <summary>
+            Gets and sets the panel background style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitContainerActionList.SeparatorStyle">
+            <summary>
+            Gets and sets the separator style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitContainerActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonTagInputActionList">
+            <summary>
+            Smart-tag action list for <see cref="T:Krypton.Toolkit.KryptonTagInput"/>.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTagInputActionList.#ctor(Krypton.Toolkit.KryptonTagInputDesigner)">
+            <summary>
+            Initialize a new instance of the <see cref="T:Krypton.Toolkit.KryptonTagInputActionList"/> class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.CueHintText">
+            <summary>Gets or sets cue hint text shown in the empty input.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.AllowDuplicates">
+            <summary>Gets or sets whether duplicate tag text is allowed.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.MaxTags">
+            <summary>Gets or sets the maximum number of tags, or 0 for no limit.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.ReadOnly">
+            <summary>Gets or sets whether the input is read-only.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.EnableSuggestions">
+            <summary>Gets or sets whether suggestion auto-complete is enabled.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.ShowRemoveButton">
+            <summary>Gets or sets whether each chip shows a close button.</summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTagInputActionList.PaletteMode">
+            <summary>Gets and sets the palette mode.</summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTagInputActionList.GetSortedActionItems">
+            <inheritdoc />
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTextBoxActionList.#ctor(Krypton.Toolkit.KryptonTextBoxDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonTextBoxActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.InputControlStyle">
+            <summary>
+            Gets and sets the input control style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.Multiline">
+            <summary>
+            Gets and sets the Multiline mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.WordWrap">
+            <summary>
+            Gets and sets the WordWrap mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.UseSystemPasswordChar">
+            <summary>
+            Gets and sets the UseSystemPasswordChar mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTextBoxActionList.Font">
+            <value>The text box font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTextBoxActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTrackBarActionList.#ctor(Krypton.Toolkit.KryptonTrackBarDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonTrackBarActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.TickStyle">
+            <summary>
+            Gets and sets the track bar tick style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.TrackBarSize">
+            <summary>
+            Gets and sets the track bar size.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.Minimum">
+            <summary>
+            Gets and sets the track bar minium value.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.Maximum">
+            <summary>
+            Gets and sets the track bar maximum value.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.SmallChange">
+            <summary>
+            Gets and sets the track bar small change value.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTrackBarActionList.LargeChange">
+            <summary>
+            Gets and sets the track bar large change value.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTrackBarActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTreeViewActionList.#ctor(Krypton.Toolkit.KryptonTreeViewDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonTreeViewActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.KryptonContextMenu">
+            <summary>Gets or sets the Krypton Context Menu.</summary>
+            <value>The Krypton Context Menu.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.ItemStyle">
+            <summary>
+            Gets and sets the syle used for tree items.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.BackStyle">
+            <summary>
+            Gets and sets the background drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.BorderStyle">
+            <summary>
+            Gets and sets the border drawing style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.Sorted">
+            <summary>
+            Gets and sets the selection mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.StateCommonShortTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonTreeViewActionList.StateCommonLongTextFont">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonTreeViewActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonVScrollBarActionList.GetSortedActionItems">
+            <summary>Returns the collection of <see cref="T:System.ComponentModel.Design.DesignerActionItem">DesignerActionItem</see> objects contained in the list.</summary>
+            <returns>A <see cref="T:System.ComponentModel.Design.DesignerActionItem">DesignerActionItem</see> array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonWrapLabelActionList.#ctor(Krypton.Toolkit.KryptonWrapLabelDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonWrapLabelActionList class.
+            </summary>
+            <param name="owner">Designer that owns this action list instance.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonWrapLabelActionList.LabelStyle">
+            <summary>
+            Gets and sets the label style.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonWrapLabelActionList.PaletteMode">
+            <summary>
+            Gets and sets the palette mode.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonWrapLabelActionList.Font">
+            <summary>Gets or sets the font.</summary>
+            <value>The font.</value>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonWrapLabelActionList.GetSortedActionItems">
+            <summary>
+            Returns the collection of DesignerActionItem objects contained in the list.
+            </summary>
+            <returns>A DesignerActionItem array that contains the items in this list.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonVScrollBarDesigner.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Krypton.Toolkit.KryptonVScrollBarDesigner" /> class.</summary>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonDesignerActionItem">
+            <summary>
+            Action item that presents as a method call but calls a property.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDesignerActionItem.#ctor(System.ComponentModel.Design.DesignerVerb,System.String)">
+            <summary>
+            Initialize a new instance of the KrpytonDesignerActionVerbItem class.
+            </summary>
+            <param name="verb">Verb instance to wrap.</param>
+            <param name="category">Name of the category the action belongs to.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDesignerActionItem.Invoke">
+            <summary>
+             Programmatically executes the method associated with the item.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDesignerActionItem.Category">
+            <summary>
+            Gets the group name for an item.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDesignerActionItem.Description">
+            <summary>
+            Gets the supplemental text for the item.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDesignerActionItem.DisplayName">
+            <summary>
+            Gets the text for this item.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDesignerActionItem.IncludeAsDesignerVerb">
+            <summary>
+            Gets a value that indicates the item should appear in other user interface contexts.
+            </summary>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonDesignerActionItem.MemberName">
+            <summary>
+            Gets the name of the method that this item is associated with.
+            </summary>
+        </member>
+        <member name="T:Krypton.Toolkit.KryptonDesignerSdkCompat">
+            <summary>
+            Adapts designer collection overrides between in-process <see cref="T:System.Collections.ICollection"/>
+            and WinForms Designer SDK <c>IReadOnlyCollection{IComponent}</c>.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDesignerSdkCompat.Associated(System.Collections.IEnumerable)">
+            <summary>
+            Copies associated design-time components into an SDK-compatible collection.
+            </summary>
+            <param name="source">Existing associated-component sequence.</param>
+            <returns>A read-only collection of <see cref="T:System.ComponentModel.IComponent"/> instances.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDesignerSdkCompat.Associated(System.Collections.IEnumerable,System.Collections.IEnumerable)">
+            <summary>
+            Returns <paramref name="preferred"/> when present; otherwise <paramref name="fallback"/>.
+            </summary>
+            <param name="preferred">Preferred associated components, or <see langword="null"/>.</param>
+            <param name="fallback">Fallback associated components.</param>
+            <returns>A read-only collection of <see cref="T:System.ComponentModel.IComponent"/> instances.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonDesignerSdkCompat.ToArrayList(System.Collections.IEnumerable)">
+            <summary>
+            Copies a sequence into an <see cref="T:System.Collections.ArrayList"/>.
+            SDK <c>AssociatedComponents</c> is not an <see cref="T:System.Collections.ICollection"/>, so the ArrayList constructor cannot take it.
+            </summary>
+            <param name="source">Source sequence.</param>
+            <returns>A new <see cref="T:System.Collections.ArrayList"/> containing the source items.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerGlyph.#ctor(System.ComponentModel.Design.ISelectionService,Microsoft.DotNet.DesignTools.Designers.Behaviors.BehaviorService,Microsoft.DotNet.DesignTools.Designers.Behaviors.Adorner,System.ComponentModel.Design.IDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonSplitContainerGlyph class.
+            </summary>
+            <param name="selectionService">Reference to the selection service.</param>
+            <param name="behaviorService">Reference to the behavior service.</param>
+            <param name="adorner">Reference to the containing adorner.</param>
+            <param name="relatedDesigner">Reference to the containing designer.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerGlyph.GetHitTest(System.Drawing.Point)">
+            <summary>
+             Provides hit test logic.
+            </summary>
+            <param name="pt">A point to hit-test.</param>
+            <returns> A Cursor if the Glyph is associated with p; otherwise, a null reference.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerGlyph.Paint(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+             Provides paint logic.
+            </summary>
+            <param name="e">A PaintEventArgs that contains the event data.</param>
+        </member>
+        <member name="P:Krypton.Toolkit.KryptonSplitContainerGlyph.Bounds">
+            <summary>
+             Gets the bounds of the Glyph.
+            </summary>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerBehavior.#ctor(System.ComponentModel.Design.IDesigner)">
+            <summary>
+            Initialize a new instance of the KryptonSplitContainerBehavior class.
+            </summary>
+            <param name="relatedDesigner">Reference to the containing designer.</param>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerBehavior.OnMouseEnter(Microsoft.DotNet.DesignTools.Designers.Behaviors.Glyph)">
+            <summary>
+             Called when any mouse-enter message enters the adorner window of the BehaviorService.
+            </summary>
+            <param name="g">A Glyph.</param>
+            <returns>true if the message was handled; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerBehavior.OnMouseDown(Microsoft.DotNet.DesignTools.Designers.Behaviors.Glyph,System.Windows.Forms.MouseButtons,System.Drawing.Point)">
+            <summary>
+             Called when any mouse-down message enters the adorner window of the BehaviorService.
+            </summary>
+            <param name="g">A Glyph.</param>
+            <param name="button">A MouseButtons value indicating which button was clicked.</param>
+            <param name="pt">The location at which the click occurred.</param>
+            <returns>true if the message was handled; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerBehavior.OnMouseMove(Microsoft.DotNet.DesignTools.Designers.Behaviors.Glyph,System.Windows.Forms.MouseButtons,System.Drawing.Point)">
+            <summary>
+             Called when any mouse-move message enters the adorner window of the BehaviorService.
+            </summary>
+            <param name="g">A Glyph.</param>
+            <param name="button">A MouseButtons value indicating which button was clicked.</param>
+            <param name="pt">The location at which the move occurred.</param>
+            <returns>true if the message was handled; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerBehavior.OnMouseUp(Microsoft.DotNet.DesignTools.Designers.Behaviors.Glyph,System.Windows.Forms.MouseButtons,System.Drawing.Point)">
+            <summary>
+             Called when any mouse-up message enters the adorner window of the BehaviorService.
+            </summary>
+            <param name="g">A Glyph.</param>
+            <param name="button">A MouseButtons value indicating which button was clicked.</param>
+            <param name="pt">The location at which the click occurred.</param>
+            <returns>true if the message was handled; otherwise, false.</returns>
+        </member>
+        <member name="M:Krypton.Toolkit.KryptonSplitContainerBehavior.OnMouseLeave(Microsoft.DotNet.DesignTools.Designers.Behaviors.Glyph)">
+            <summary>
+             Called when any mouse-leave message enters the adorner window of the BehaviorService.
+            </summary>
+            <param name="g">A Glyph.</param>
+            <returns>true if the message was handled; otherwise, false.</returns>
+        </member>
+        <member name="T:Krypton.WinFormsDesignerSdk.KryptonDesignerTypeRoutingProvider">
+            <summary>
+            MEF type-routing provider compiled into each DesignToolsServer assembly.
+            Registers every <see cref="T:Microsoft.DotNet.DesignTools.Designers.ComponentDesigner"/> in this assembly under both its
+            short name and its full name so <c>[Designer("Name")]</c> and assembly-qualified
+            <c>[Designer]</c> strings resolve without a hand-maintained catalogue.
+            </summary>
+        </member>
+        <member name="M:Krypton.WinFormsDesignerSdk.KryptonDesignerTypeRoutingProvider.GetDefinitions">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>
