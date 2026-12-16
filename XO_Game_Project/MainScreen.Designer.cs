@@ -28,133 +28,26 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.boxMainBOX = new System.Windows.Forms.Button();
-            this.Field1 = new System.Windows.Forms.Button();
-            this.Field3 = new System.Windows.Forms.Button();
-            this.Field2 = new System.Windows.Forms.Button();
-            this.Field4 = new System.Windows.Forms.Button();
-            this.Field5 = new System.Windows.Forms.Button();
-            this.Field6 = new System.Windows.Forms.Button();
-            this.Field7 = new System.Windows.Forms.Button();
-            this.Field8 = new System.Windows.Forms.Button();
-            this.Field9 = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
             this.button4 = new System.Windows.Forms.Button();
             this.button6 = new System.Windows.Forms.Button();
-            this.button8 = new System.Windows.Forms.Button();
+            this.boxO_Winner = new System.Windows.Forms.Button();
             this.lblResult = new System.Windows.Forms.Label();
             this.lblNumberOfRounds = new System.Windows.Forms.Label();
-            this.button7 = new System.Windows.Forms.Button();
+            this.boxX_Winner = new System.Windows.Forms.Button();
             this.comboBox1 = new System.Windows.Forms.ComboBox();
             this.comboBox2 = new System.Windows.Forms.ComboBox();
             this.button5 = new System.Windows.Forms.Button();
-            this.button10 = new System.Windows.Forms.Button();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.ctrlGameField1 = new XO_Game_Project.ctrlGameField();
+            this.boxX_RoundWinner = new System.Windows.Forms.Button();
+            this.button10 = new System.Windows.Forms.Button();
             this.button9 = new System.Windows.Forms.Button();
+            this.boxO_RoundWinner = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // boxMainBOX
-            // 
-            this.boxMainBOX.BackColor = System.Drawing.Color.LightGray;
-            this.boxMainBOX.Enabled = false;
-            this.boxMainBOX.Location = new System.Drawing.Point(825, 390);
-            this.boxMainBOX.Name = "boxMainBOX";
-            this.boxMainBOX.Size = new System.Drawing.Size(1265, 1250);
-            this.boxMainBOX.TabIndex = 0;
-            this.boxMainBOX.UseVisualStyleBackColor = false;
-            // 
-            // Field1
-            // 
-            this.Field1.BackColor = System.Drawing.SystemColors.Control;
-            this.Field1.Location = new System.Drawing.Point(900, 450);
-            this.Field1.Name = "Field1";
-            this.Field1.Size = new System.Drawing.Size(300, 300);
-            this.Field1.TabIndex = 1;
-            this.Field1.UseVisualStyleBackColor = false;
-            this.Field1.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field3
-            // 
-            this.Field3.BackColor = System.Drawing.SystemColors.Control;
-            this.Field3.Location = new System.Drawing.Point(1710, 450);
-            this.Field3.Name = "Field3";
-            this.Field3.Size = new System.Drawing.Size(300, 300);
-            this.Field3.TabIndex = 2;
-            this.Field3.UseVisualStyleBackColor = false;
-            this.Field3.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field2
-            // 
-            this.Field2.BackColor = System.Drawing.SystemColors.Control;
-            this.Field2.Location = new System.Drawing.Point(1305, 450);
-            this.Field2.Name = "Field2";
-            this.Field2.Size = new System.Drawing.Size(300, 300);
-            this.Field2.TabIndex = 3;
-            this.Field2.UseVisualStyleBackColor = false;
-            this.Field2.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field4
-            // 
-            this.Field4.BackColor = System.Drawing.SystemColors.Control;
-            this.Field4.Location = new System.Drawing.Point(900, 870);
-            this.Field4.Name = "Field4";
-            this.Field4.Size = new System.Drawing.Size(300, 300);
-            this.Field4.TabIndex = 4;
-            this.Field4.UseVisualStyleBackColor = false;
-            this.Field4.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field5
-            // 
-            this.Field5.BackColor = System.Drawing.SystemColors.Control;
-            this.Field5.Location = new System.Drawing.Point(1305, 870);
-            this.Field5.Name = "Field5";
-            this.Field5.Size = new System.Drawing.Size(300, 300);
-            this.Field5.TabIndex = 5;
-            this.Field5.UseVisualStyleBackColor = false;
-            this.Field5.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field6
-            // 
-            this.Field6.BackColor = System.Drawing.SystemColors.Control;
-            this.Field6.Location = new System.Drawing.Point(1710, 870);
-            this.Field6.Name = "Field6";
-            this.Field6.Size = new System.Drawing.Size(300, 300);
-            this.Field6.TabIndex = 6;
-            this.Field6.UseVisualStyleBackColor = false;
-            this.Field6.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field7
-            // 
-            this.Field7.BackColor = System.Drawing.SystemColors.Control;
-            this.Field7.Location = new System.Drawing.Point(900, 1275);
-            this.Field7.Name = "Field7";
-            this.Field7.Size = new System.Drawing.Size(300, 300);
-            this.Field7.TabIndex = 7;
-            this.Field7.UseVisualStyleBackColor = false;
-            this.Field7.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field8
-            // 
-            this.Field8.BackColor = System.Drawing.SystemColors.Control;
-            this.Field8.Location = new System.Drawing.Point(1305, 1275);
-            this.Field8.Name = "Field8";
-            this.Field8.Size = new System.Drawing.Size(300, 300);
-            this.Field8.TabIndex = 8;
-            this.Field8.UseVisualStyleBackColor = false;
-            this.Field8.Click += new System.EventHandler(this.Field_Click);
-            // 
-            // Field9
-            // 
-            this.Field9.BackColor = System.Drawing.SystemColors.Control;
-            this.Field9.Location = new System.Drawing.Point(1710, 1275);
-            this.Field9.Name = "Field9";
-            this.Field9.Size = new System.Drawing.Size(300, 300);
-            this.Field9.TabIndex = 9;
-            this.Field9.UseVisualStyleBackColor = false;
-            this.Field9.Click += new System.EventHandler(this.Field_Click);
             // 
             // button1
             // 
@@ -210,18 +103,17 @@
             this.button6.TabIndex = 15;
             this.button6.UseVisualStyleBackColor = false;
             // 
-            // button8
+            // boxO_Winner
             // 
-            this.button8.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.button8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.button8.FlatAppearance.BorderSize = 0;
-            this.button8.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button8.Location = new System.Drawing.Point(1725, 60);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(256, 256);
-            this.button8.TabIndex = 17;
-            this.button8.UseVisualStyleBackColor = false;
-            
+            this.boxO_Winner.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.boxO_Winner.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.boxO_Winner.FlatAppearance.BorderSize = 0;
+            this.boxO_Winner.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.boxO_Winner.Location = new System.Drawing.Point(1725, 60);
+            this.boxO_Winner.Name = "boxO_Winner";
+            this.boxO_Winner.Size = new System.Drawing.Size(256, 256);
+            this.boxO_Winner.TabIndex = 17;
+            this.boxO_Winner.UseVisualStyleBackColor = false;
             // 
             // lblResult
             // 
@@ -243,18 +135,18 @@
             this.lblNumberOfRounds.TabIndex = 19;
             this.lblNumberOfRounds.Text = "Round X/X";
             // 
-            // button7
+            // boxX_Winner
             // 
-            this.button7.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.button7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.button7.FlatAppearance.BorderSize = 0;
-            this.button7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button7.Location = new System.Drawing.Point(945, 60);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(256, 256);
-            this.button7.TabIndex = 16;
-            this.button7.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
-            this.button7.UseVisualStyleBackColor = false;
+            this.boxX_Winner.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.boxX_Winner.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.boxX_Winner.FlatAppearance.BorderSize = 0;
+            this.boxX_Winner.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.boxX_Winner.Location = new System.Drawing.Point(945, 60);
+            this.boxX_Winner.Name = "boxX_Winner";
+            this.boxX_Winner.Size = new System.Drawing.Size(256, 256);
+            this.boxX_Winner.TabIndex = 16;
+            this.boxX_Winner.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.boxX_Winner.UseVisualStyleBackColor = false;
             // 
             // comboBox1
             // 
@@ -298,16 +190,6 @@
             this.button5.TabIndex = 14;
             this.button5.UseVisualStyleBackColor = false;
             // 
-            // button10
-            // 
-            this.button10.BackColor = System.Drawing.SystemColors.Control;
-            this.button10.Image = global::XO_Game_Project.Properties.Resources.profile;
-            this.button10.Location = new System.Drawing.Point(2610, 60);
-            this.button10.Name = "button10";
-            this.button10.Size = new System.Drawing.Size(256, 256);
-            this.button10.TabIndex = 23;
-            this.button10.UseVisualStyleBackColor = false;
-            // 
             // dataGridView1
             // 
             this.dataGridView1.BackgroundColor = System.Drawing.Color.WhiteSmoke;
@@ -320,6 +202,43 @@
             this.dataGridView1.Size = new System.Drawing.Size(660, 915);
             this.dataGridView1.TabIndex = 24;
             // 
+            // ctrlGameField1
+            // 
+            this.ctrlGameField1._TotalRounds = 5;
+            this.ctrlGameField1.BackColor = System.Drawing.Color.Silver;
+            this.ctrlGameField1.Location = new System.Drawing.Point(840, 390);
+            this.ctrlGameField1.Name = "ctrlGameField1";
+            this.ctrlGameField1.Size = new System.Drawing.Size(1250, 1427);
+            this.ctrlGameField1.TabIndex = 25;
+            this.ctrlGameField1.onGameFinshed += new System.Action(this.ctrlGameField1_onGameFinshed);
+            this.ctrlGameField1.onRoundFinshed += new System.Action<char>(this.ctrlGameField1_onRoundFinshed);
+            this.ctrlGameField1.onGameReset += new System.Action(this.ctrlGameField1_onGameReset);
+            // 
+            // boxX_RoundWinner
+            // 
+            this.boxX_RoundWinner.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.boxX_RoundWinner.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.boxX_RoundWinner.FlatAppearance.BorderSize = 0;
+            this.boxX_RoundWinner.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.boxX_RoundWinner.Image = global::XO_Game_Project.Properties.Resources.reward;
+            this.boxX_RoundWinner.Location = new System.Drawing.Point(960, 60);
+            this.boxX_RoundWinner.Name = "boxX_RoundWinner";
+            this.boxX_RoundWinner.Size = new System.Drawing.Size(256, 256);
+            this.boxX_RoundWinner.TabIndex = 26;
+            this.boxX_RoundWinner.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.boxX_RoundWinner.UseVisualStyleBackColor = false;
+            this.boxX_RoundWinner.Visible = false;
+            // 
+            // button10
+            // 
+            this.button10.BackColor = System.Drawing.SystemColors.Control;
+            this.button10.Image = global::XO_Game_Project.Properties.Resources.profile;
+            this.button10.Location = new System.Drawing.Point(2610, 60);
+            this.button10.Name = "button10";
+            this.button10.Size = new System.Drawing.Size(256, 256);
+            this.button10.TabIndex = 23;
+            this.button10.UseVisualStyleBackColor = false;
+            // 
             // button9
             // 
             this.button9.BackColor = System.Drawing.SystemColors.Control;
@@ -330,12 +249,30 @@
             this.button9.TabIndex = 22;
             this.button9.UseVisualStyleBackColor = false;
             // 
+            // boxO_RoundWinner
+            // 
+            this.boxO_RoundWinner.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.boxO_RoundWinner.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.boxO_RoundWinner.FlatAppearance.BorderSize = 0;
+            this.boxO_RoundWinner.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.boxO_RoundWinner.Image = global::XO_Game_Project.Properties.Resources.reward;
+            this.boxO_RoundWinner.Location = new System.Drawing.Point(1725, 60);
+            this.boxO_RoundWinner.Name = "boxO_RoundWinner";
+            this.boxO_RoundWinner.Size = new System.Drawing.Size(256, 256);
+            this.boxO_RoundWinner.TabIndex = 27;
+            this.boxO_RoundWinner.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.boxO_RoundWinner.UseVisualStyleBackColor = false;
+            this.boxO_RoundWinner.Visible = false;
+            // 
             // MainScreen
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(14F, 29F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ControlDark;
             this.ClientSize = new System.Drawing.Size(2939, 1837);
+            this.Controls.Add(this.boxO_RoundWinner);
+            this.Controls.Add(this.boxX_RoundWinner);
+            this.Controls.Add(this.ctrlGameField1);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.button10);
             this.Controls.Add(this.button9);
@@ -343,26 +280,17 @@
             this.Controls.Add(this.comboBox1);
             this.Controls.Add(this.lblNumberOfRounds);
             this.Controls.Add(this.lblResult);
-            this.Controls.Add(this.button8);
-            this.Controls.Add(this.button7);
+            this.Controls.Add(this.boxO_Winner);
+            this.Controls.Add(this.boxX_Winner);
             this.Controls.Add(this.button6);
             this.Controls.Add(this.button5);
             this.Controls.Add(this.button4);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.Field9);
-            this.Controls.Add(this.Field8);
-            this.Controls.Add(this.Field7);
-            this.Controls.Add(this.Field6);
-            this.Controls.Add(this.Field5);
-            this.Controls.Add(this.Field4);
-            this.Controls.Add(this.Field2);
-            this.Controls.Add(this.Field3);
-            this.Controls.Add(this.Field1);
-            this.Controls.Add(this.boxMainBOX);
             this.Name = "MainScreen";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.MainScreen_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -370,24 +298,13 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Button boxMainBOX;
-        private System.Windows.Forms.Button Field1;
-        private System.Windows.Forms.Button Field3;
-        private System.Windows.Forms.Button Field2;
-        private System.Windows.Forms.Button Field4;
-        private System.Windows.Forms.Button Field5;
-        private System.Windows.Forms.Button Field6;
-        private System.Windows.Forms.Button Field7;
-        private System.Windows.Forms.Button Field8;
-        private System.Windows.Forms.Button Field9;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Button button3;
         private System.Windows.Forms.Button button4;
         private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button8;
+        private System.Windows.Forms.Button boxX_Winner;
+        private System.Windows.Forms.Button boxO_Winner;
         private System.Windows.Forms.Label lblResult;
         private System.Windows.Forms.Label lblNumberOfRounds;
         private System.Windows.Forms.ComboBox comboBox1;
@@ -396,6 +313,9 @@
         private System.Windows.Forms.Button button5;
         private System.Windows.Forms.Button button10;
         private System.Windows.Forms.DataGridView dataGridView1;
+        private ctrlGameField ctrlGameField1;
+        private System.Windows.Forms.Button boxX_RoundWinner;
+        private System.Windows.Forms.Button boxO_RoundWinner;
     }
 }
 

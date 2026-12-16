@@ -13,44 +13,77 @@ namespace XO_Game_Project
 {
     public partial class MainScreen : Form
     {
-
-        public event EventHandler evFieldChanged;
+        byte _X_Points = 0;
+        byte _O_Points = 0;
+        byte TotalRounds = 5;
+        byte NumberOfPlayedRounds = 0;
 
         public MainScreen()
         {
             InitializeComponent();
         }
 
-        enum enTurn { X = 1 , O  = 2 }
-
-        enTurn Turn = enTurn.X;
-
-        bool ChoosingMode = true;
-
-        private void InvokeAllEventOfField(EventHandler Event)
+        private void MainScreen_Load(object sender, EventArgs e)
         {
-            Button[] buttons = { Field1, Field2, Field3, Field4, Field5, Field6, Field7, Field8, Field9 };
-            foreach (Button button in buttons)
+            _UpdateResult();
+        }
+
+        private void _UpdateResult()
+        {
+            lblNumberOfRounds.Text = $"Round {NumberOfPlayedRounds} / {TotalRounds}";
+            lblResult.Text = $"{_X_Points} / {_O_Points}";
+        }
+
+        private void ctrlGameField1_onRoundFinshed(char obj)
+        {
+            NumberOfPlayedRounds++;
+
+            if (obj == 'X')
             {
-                if (button.Enabled)
+                _X_Points++;
+            }
+            else if (obj == 'O')
+            {
+                _O_Points++;
+            }
+
+            if (NumberOfPlayedRounds == TotalRounds)
+            {
+                if (obj == 'X')
                 {
-                    button.Click += Field_Click;
+                    boxX_RoundWinner.Visible = true;
+
+                }
+                else if (obj == 'O')
+                {
+                    boxO_RoundWinner.Visible = true;
                 }
             }
+
+            
         }
 
-        private void Field_Click(object sender, EventArgs e)
+        private void ctrlGameField1_onGameFinshed()
         {
-            Button btn = (Button)sender;
-
-            if (Turn == enTurn.X)
+            if (_X_Points > _O_Points)
             {
-                btn.Image = Resources.X;
+                boxX_Winner.Visible = true;
             }
-            //btn.Click += 
-
+            else if (_O_Points > _X_Points)
+            {
+                boxO_Winner.Visible = true;
+            }
+            
         }
 
-        
-    }
+        private void ctrlGameField1_onGameReset()
+        {
+            boxO_RoundWinner.Visible = false;
+            boxX_RoundWinner.Visible = false;
+            boxO_Winner.Visible = false;
+            boxX_Winner.Visible = false;
+
+            _UpdateResult();
+        }
+    }//Class End
 }
